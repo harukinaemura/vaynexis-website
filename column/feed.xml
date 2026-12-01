@@ -4,8 +4,32 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-11-28T00:00:00+09:00</updated>
+  <updated>2026-12-01T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>レターパックの「ご依頼主様保管用シール」ははがす？はがせない時と返信用の追跡番号</title>
+    <link href="https://vaynexis.jp/column/japanpost-letterpack-sender-seal-tracking-number"/>
+    <id>https://vaynexis.jp/column/japanpost-letterpack-sender-seal-tracking-number</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <summary>レターパックの「ご依頼主様保管用シール」ははがして出すのか、はがした後どこに貼って残すか、はがせないときはどうするか、返信用レターパックを同封するとき追跡番号をどう控えるかを、日本郵便のよくある質問と追跡サービスの案内で確かめます。配達証との違いや追跡できる期間もまとめます。</summary>
+  </entry>
+  <entry>
+    <title>Outlook（アウトルック）の新規メールのポップアップを表示しない・止めるには？</title>
+    <link href="https://vaynexis.jp/column/outlook-new-mail-notification-popup-off"/>
+    <id>https://vaynexis.jp/column/outlook-new-mail-notification-popup-off</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <summary>Outlook（アウトルック）の新規メールのポップアップを表示しない・止める（非表示にする）方法を、Microsoft サポートで確かめます。新しい Outlook・従来の Outlook・Outlook.com・Mac・Windows の通知の設定と、音だけ止める方法、会議中だけ止める［応答不可］をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>郵便局の当日集荷は何時まで？Web・電話の締切と時間帯、当日発送の確認先</title>
+    <link href="https://vaynexis.jp/column/web-pickup-same-day-cutoff"/>
+    <id>https://vaynexis.jp/column/web-pickup-same-day-cutoff</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <summary>郵便局（ゆうパック）の当日集荷は何時まで申し込めるかを、日本郵便の案内で確かめます。Webは集荷時間帯が4つの地域で16時、2つの地域で12時、集荷専用電話は16時と15時を過ぎると翌日の集荷です。受付時刻ごとに選べる時間帯、当日の発送に間に合うかの確認先もまとめます。</summary>
+  </entry>
   <entry>
     <title>PowerPoint（パワポ）のスペルチェックをオフにして赤い波線を消すには？Mac も</title>
     <link href="https://vaynexis.jp/column/powerpoint-spell-check-red-underline-off"/>
@@ -381,29 +405,5 @@
     <published>2026-11-10T00:00:00+09:00</published>
     <updated>2026-11-19T00:00:00+09:00</updated>
     <summary>労働者名簿に書く必要項目（氏名・生年月日・履歴・性別・住所・従事する業務の種類・雇入の年月日・退職・死亡）と様式第十九号、社長・役員を載せるかについての厚生労働省の通達の考え方、社員名簿や本社一括のシステムで代えるときの条件、入社時と変更時の手順、保存期間を確かめます。</summary>
-  </entry>
-  <entry>
-    <title>作業帯図とは？道路使用許可の作業帯図・現場案内図の描き方と添付の確認</title>
-    <link href="https://vaynexis.jp/column/road-use-permit-work-zone-drawings"/>
-    <id>https://vaynexis.jp/column/road-use-permit-work-zone-drawings</id>
-    <published>2026-11-09T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>作業帯図とは、道路で工事・作業をするとき道路使用許可申請書に添える「道路使用状況図」で、作業帯の位置や資器材・交通誘導員の配置を示します。現場案内図との違い、申請書の欄の書き方、手数料、電子申請での添付、変更届で直せる範囲、保安施設の標準図を、警視庁・警察庁の案内と法令で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>PDFに入力欄を追加する方法と、届いたPDFに文字を入れる方法（Acrobat）</title>
-    <link href="https://vaynexis.jp/column/acrobat-fill-received-pdf-form-text"/>
-    <id>https://vaynexis.jp/column/acrobat-fill-received-pdf-form-text</id>
-    <published>2026-11-09T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>PDFに入力ボックス（テキストフィールド）を追加するには、Acrobat の［フォームの準備］で「フォームを作成」し、［フォームコンポーネントを追加］で欄を足します。届いたPDFへの記入、欄の無いフラットフォーム、入力できないときの確かめ方も Adobe のヘルプで確かめます。</summary>
-  </entry>
-  <entry>
-    <title>定期健康診断結果報告書と本人への結果通知の違い｜健診結果は会社に届く？</title>
-    <link href="https://vaynexis.jp/column/employee-regular-health-checkup-result-delivery-check"/>
-    <id>https://vaynexis.jp/column/employee-regular-health-checkup-result-delivery-check</id>
-    <published>2026-11-09T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>定期健康診断の結果は会社が受け取り、受診した本人へ遅滞なく通知します。常時50人以上の事業場が所轄の労働基準監督署長へ出す「定期健康診断結果報告書」の報告事項と電子申請、健康診断個人票の5年保存、再検査の結果の扱い、本人へ渡す前の照合を、労働安全衛生規則と厚生労働省の資料で確かめます。</summary>
   </entry>
 </feed>
