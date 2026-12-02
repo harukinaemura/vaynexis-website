@@ -4,8 +4,16 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-12-01T00:00:00+09:00</updated>
+  <updated>2026-12-02T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>経理を整え、利益と資金繰りを見える化｜nicommune株式会社の伴走型支援</title>
+    <link href="https://vaynexis.jp/column/partner-nicommune-cloud-accounting"/>
+    <id>https://vaynexis.jp/column/partner-nicommune-cloud-accounting</id>
+    <published>2026-12-02T00:00:00+09:00</published>
+    <updated>2026-12-02T00:00:00+09:00</updated>
+    <summary>経理やお金のことを相談できる相手を探している少人数の会社の経営者やフリーランスの方に、東京・渋谷のnicommune株式会社をご紹介します。経理を整え、利益・資金繰り・手元資金を見える化する伴走型支援と、当社との得意な領域の違いを書きます。</summary>
+  </entry>
   <entry>
     <title>レターパックの「ご依頼主様保管用シール」ははがす？はがせない時と返信用の追跡番号</title>
     <link href="https://vaynexis.jp/column/japanpost-letterpack-sender-seal-tracking-number"/>
@@ -397,13 +405,5 @@
     <published>2026-11-10T00:00:00+09:00</published>
     <updated>2026-11-19T00:00:00+09:00</updated>
     <summary>Googleスライドで写真を丸くするには、画像を選んで切り抜きアイコンの横の下矢印から図形を選ぶ「マスク処理」を使います。写真の形を変える手順、楕円にならないようにアスペクト比を固定する方法、丸い枠線の付け方、明るさの調整と元に戻す方法、Googleドキュメントでは案内が違う点を、Google のヘルプで確かめます。</summary>
-  </entry>
-  <entry>
-    <title>委託事業者との取引に関する調査とは？回答義務・期限・調査専用サイトの確かめ方</title>
-    <link href="https://vaynexis.jp/column/toriteki-survey-response-official-check"/>
-    <id>https://vaynexis.jp/column/toriteki-survey-response-official-check</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>公正取引委員会の「委託事業者との取引に関する調査」は、発注元が出した名簿を基に取引先へ協力を依頼する取適法の調査です。調査専用サイトが公式か、通知書の日付ごとの期限、回答内容の扱い、回答義務の案内、事務局の電話番号を確かめます。</summary>
   </entry>
 </feed>
