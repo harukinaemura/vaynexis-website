@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="/assets/renewal-guides.css">
   <link rel="stylesheet" href="/assets/inner-navigation.css">
   <link rel="stylesheet" href="/assets/column.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Claudeを会社で使い始める前に確認すること。TeamとEnterpriseの違い、データの扱い、管理者の決め方","description":"Claudeを会社で使い始める前に、法人向けのTeamとEnterpriseの違い、入力した内容がモデルの学習に使われるか、管理者とメンバーの招待・削除のしかたを、Anthropicの公式ページで確かめてまとめました。社内で決めること5つと確認表つき。","datePublished":"2026-11-01","dateModified":"2026-11-01","inLanguage":"ja","author":{"@type":"Organization","name":"合同会社Vaynexis","url":"https://vaynexis.jp/company"},"publisher":{"@type":"Organization","name":"合同会社Vaynexis","url":"https://vaynexis.jp/"},"image":"https://vaynexis.jp/assets/og-image.png","mainEntityOfPage":"https://vaynexis.jp/column/claude-business-setup"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Claudeを会社で使い始める前に確認すること。TeamとEnterpriseの違い、データの扱い、管理者の決め方","description":"Claudeを会社で使い始める前に、法人向けのTeamとEnterpriseの違い、入力した内容がモデルの学習に使われるか、管理者とメンバーの招待・削除のしかたを、Anthropicの公式ページで確かめてまとめました。社内で決めること5つと確認表つき。","datePublished":"2026-11-01","dateModified":"2026-12-01","inLanguage":"ja","author":{"@type":"Organization","name":"合同会社Vaynexis","url":"https://vaynexis.jp/company"},"publisher":{"@type":"Organization","name":"合同会社Vaynexis","url":"https://vaynexis.jp/"},"image":"https://vaynexis.jp/assets/og-image.png","mainEntityOfPage":"https://vaynexis.jp/column/claude-business-setup"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://vaynexis.jp/"},{"@type":"ListItem","position":2,"name":"コラム","item":"https://vaynexis.jp/column"},{"@type":"ListItem","position":3,"name":"生成AIの使い方と情報管理","item":"https://vaynexis.jp/column/topics/ai-use"},{"@type":"ListItem","position":4,"name":"Claudeを会社で使い始める前に確認すること","item":"https://vaynexis.jp/column/claude-business-setup"}]}</script>
 </head>
 <body>
@@ -69,14 +69,15 @@
   <header class="sec"><div class="wrap">
     <h1 class="h1" id="col-title">Claudeを会社で使い始める前に確認すること。TeamとEnterpriseの違い、データの扱い、管理者の決め方</h1>
     <div class="col-key"><p class="col-key__label">要点</p><p>Claudeを会社で使うときは、個人のアカウントではなく、法人向けのプラン（Team または Enterprise）で契約するかを先に決めます。Anthropic の公式ページでは、Team は2〜150席の席単位、Enterprise は最低20席とされ、どちらも、入力した内容は既定ではモデルの学習に使わないと書かれています。ロールの設定・監査ログ・データ保持の設定などは、Enterprise にあって Team にない機能として載っています。使い始める前に、使う業務・入力してよい情報・管理者・退職時の手順を社内で決めておきます。</p></div>
-    <p class="col-meta">公開：2026年11月1日／情報の確認日：2026年11月1日（出典はこの記事の最後）</p>
+    <p class="col-meta">公開：2026年11月1日／更新：2026年12月1日／情報の確認日：2026年12月1日（出典はこの記事の最後）</p>
     <p>この記事は、会社や事務所で Claude（Anthropic）を仕事に使い始めるときの、最初の確認をまとめたものです。</p>
-    <p>料金・プラン・設定の内容は、2026年11月1日に Anthropic の公式ページで確かめました。プランや料金は変わることがあります（料金ページにも変更があると書かれています）。契約する前に、公式ページでお確かめください。</p>
-    <p class="notice">「社内で決めること5つ」と確認表は、当社の考えをまとめた作例です。Anthropic が示しているものではありません。</p>
+    <p>料金・プラン・設定の内容は、2026年12月1日に Anthropic の公式ページで確かめました。プランや料金は変わることがあります（料金ページにも変更があると書かれています）。契約する前に、公式ページでお確かめください。</p>
+    <p class="notice">「最初はどのプランで試すか」の勧め方は当社の整理です。「社内で決めること5つ」と確認表は、当社の考えをまとめた作例です。どちらも Anthropic が示しているものではありません。</p>
   </div></header>
 
   <nav aria-label="この記事の内容"><div class="wrap">
     <ol>
+      <li><a href="#start">最初はどのプランで試すか</a></li>
       <li><a href="#plans">法人向けのプランは、Team と Enterprise</a></li>
       <li><a href="#data">入力した内容は、モデルの学習に使われるか</a></li>
       <li><a href="#admin">管理者を決め、メンバーの招待と削除のしかたを知っておく</a></li>
@@ -86,9 +87,14 @@
     </ol>
   </div></nav>
 
+  <section class="sec" id="start" aria-labelledby="start-title"><div class="wrap">
+    <h2 class="h2" id="start-title">1．最初はどのプランで試すか</h2>
+    <p>当社では、まず小さく試すなら個人向けの Pro、使っていて使用量の上限に何度も当たるようなら Max、社内の秘密を扱う仕事に使うなら Team を考える、という順で勧めています。ただし、料金ページの個人向けプランの比較表では、モデルのトレーニングの行が「オプトアウト」と表示されています。Team・Enterprise のように既定で学習に使わない形ではなく、学習に使わせたくないときは利用者が設定で切る形なので、Pro や Max で試すときは、始める前にこの設定を確かめておきます。</p>
+  </div></section>
+
   <section class="sec" id="plans" aria-labelledby="plans-title"><div class="wrap">
-    <h2 class="h2" id="plans-title">1．法人向けのプランは、Team と Enterprise</h2>
-    <p>Anthropic の料金ページには、個人向けのプランとは別に、組織向けとして Team と Enterprise が載っています（2026年11月1日確認）。会社の仕事に使うときは、まずどちらで契約するかを決めます。違いのうち、ページに書かれている主なものは次のとおりです。</p>
+    <h2 class="h2" id="plans-title">2．法人向けのプランは、Team と Enterprise</h2>
+    <p>Anthropic の料金ページには、個人向けのプランとは別に、組織向けとして Team と Enterprise が載っています（2026年12月1日確認）。会社の仕事に使うときは、まずどちらで契約するかを決めます。違いのうち、ページに書かれている主なものは次のとおりです。</p>
     <div class="tbl"><table class="stack">
       <thead><tr><th scope="col">項目</th><th scope="col">Team</th><th scope="col">Enterprise</th></tr></thead>
       <tbody>
@@ -103,15 +109,15 @@
   </div></section>
 
   <section class="sec" id="data" aria-labelledby="data-title"><div class="wrap">
-    <h2 class="h2" id="data-title">2．入力した内容は、モデルの学習に使われるか</h2>
+    <h2 class="h2" id="data-title">3．入力した内容は、モデルの学習に使われるか</h2>
     <p>Anthropic のプライバシーセンターの記事（最終更新 2026年3月16日）は、Claude for Work（Team・Enterprise）や API などの商用の製品について、チャットやコーディングのセッションを、参加を選ばない限りモデルの学習に使わないと書いています。個人向けの Free・Pro・Max の扱いは、同じページではなく別の記事で説明されています。会社の仕事の入力を、個人のアカウントでするかどうかは、この違いを踏まえて決めます。</p>
     <p>例外として、フィードバックの機能（評価ボタン）などで、利用者が明示的に Anthropic へ送った内容は、学習に使われることがあります。社外秘の内容を扱う画面では、この機能を使わない、というルールも決められます。</p>
     <p>同じ記事は、商用のお客様の場合、お客様が個人データの管理者（コントローラー）にあたると書いています。入力する情報の範囲は、会社として決める必要があります（個人情報や、取引先と秘密を守る約束をした情報を入れてよいか）。</p>
   </div></section>
 
   <section class="sec" id="admin" aria-labelledby="admin-title"><div class="wrap">
-    <h2 class="h2" id="admin-title">3．管理者を決め、メンバーの招待と削除のしかたを知っておく</h2>
-    <p>Team と Enterprise の組織には、管理者の役割として Owner と Primary Owner があります。Primary Owner は組織に1人だけで、Owner・Primary Owner は自分自身を組織から削除できません（別の Owner か Primary Owner に削除してもらう）。請求の設定を開けるのも、Owner と Primary Owner だけです（Anthropic の「メンバーの管理」の記事・2026年11月1日確認）。</p>
+    <h2 class="h2" id="admin-title">4．管理者を決め、メンバーの招待と削除のしかたを知っておく</h2>
+    <p>Team と Enterprise の組織には、管理者の役割として Owner と Primary Owner があります。Primary Owner は組織に1人だけで、Owner・Primary Owner は自分自身を組織から削除できません（別の Owner か Primary Owner に削除してもらう）。請求の設定を開けるのも、Owner と Primary Owner だけです（Anthropic の「メンバーの管理」の記事・2026年12月1日確認）。</p>
     <div class="tbl"><table class="stack">
       <thead><tr><th scope="col">場面</th><th scope="col">公式の記事に書かれていること</th></tr></thead>
       <tbody>
@@ -125,7 +131,7 @@
   </div></section>
 
   <section class="sec" id="decide" aria-labelledby="decide-title"><div class="wrap">
-    <h2 class="h2" id="decide-title">4．使い始める前に社内で決める5つ</h2>
+    <h2 class="h2" id="decide-title">5．使い始める前に社内で決める5つ</h2>
     <ul>
       <li><strong>使う業務を1つ</strong>：たとえば「毎月の請求書の下書き」「会議メモからの議事録」。最初から全員に全部の業務を任せない</li>
       <li><strong>入力してよい情報</strong>：個人情報・取引先と秘密を守る約束をした情報・未公開の数字を、入れてよいか。入れない場合の言い換え（架空の名前に置き換えるなど）</li>
@@ -137,18 +143,18 @@
   </div></section>
 
   <section class="sec" id="check" aria-labelledby="check-title"><div class="wrap">
-    <h2 class="h2" id="check-title">5．契約の前の確認表</h2>
+    <h2 class="h2" id="check-title">6．契約の前の確認表</h2>
     <div class="tbl col-check"><table class="stack"><thead><tr><th scope="col">確認</th><th scope="col">確かめること</th></tr></thead><tbody><tr><td data-label="確認">□</td><td data-label="確かめること">個人のアカウントではなく、法人向けのプラン（Team か Enterprise）で契約するかを決めた</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">必要な機能（ロールの設定・監査ログ・データ保持の設定など）が、選ぶプランにあるかを料金ページで確かめた</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">料金（席の種類・年額か月額か・税別）を公式の料金ページで確かめ、契約の日付を記録した</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">入力した内容が既定ではモデルの学習に使われないことを、プライバシーセンターの記事で確かめた</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">入力してよい情報と、入れてはいけない情報を、文章にした</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">Primary Owner と、もう1人の Owner を決めた</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">退職・異動のときに、メンバーを外す担当と、席の数を見直す担当を決めた</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">プランや設定を、月に1回見直す日を決めた</td></tr></tbody></table></div>
   </div></section>
 
   <section class="sec" id="consult" aria-labelledby="consult-title"><div class="wrap">
-    <h2 class="h2" id="consult-title">6．当社に相談するとき</h2>
+    <h2 class="h2" id="consult-title">7．当社に相談するとき</h2>
     <p>当社（合同会社Vaynexis）は、事務員の方にClaudeを導入して支援し、毎日の事務作業を減らす仕事をしています（<a href="/ai">AIコンサルティングの内容</a>）。どの業務にAIを使うか、入力してよい情報のルール、人が結果を確認する手順を、業務ごとに設計します。AIの契約や設定そのものは、お手元で行っていただく形が基本です。</p>
     <p>法人向けのプランを選ぶ前の段階でも、<a href="/contact#soudan">滋賀の中小企業向けAI相談（初回無料相談）</a>をご利用ください。</p>
   </div></section>
 
   <section class="sec col-foot" aria-label="出典と関連する記事"><div class="wrap">
-    <h2 class="h3">出典（確認日：2026年11月1日）</h2>
+    <h2 class="h3">出典（確認日：2026年12月1日）</h2>
     <ul class="col-src">
       <li><a href="https://claude.com/pricing" rel="noopener" target="_blank">Claude（Anthropic）料金ページ</a>：Team・Enterprise の対象・席・料金の表示・機能の違い・学習の扱い（ページに日付の表示なし）</li>
       <li><a href="https://privacy.claude.com/en/articles/7996885-how-do-you-use-personal-data-in-model-training" rel="noopener" target="_blank">Anthropic プライバシーセンター「How do you use personal data in model training?」</a>：商用製品の入力の学習への利用・フィードバックの例外・コントローラー（最終更新 2026年3月16日）</li>

@@ -31,6 +31,30 @@
     <summary>郵便局（ゆうパック）の当日集荷は何時まで申し込めるかを、日本郵便の案内で確かめます。Webは集荷時間帯が4つの地域で16時、2つの地域で12時、集荷専用電話は16時と15時を過ぎると翌日の集荷です。受付時刻ごとに選べる時間帯、当日の発送に間に合うかの確認先もまとめます。</summary>
   </entry>
   <entry>
+    <title>測量標・測量成果の使用承認申請書は何を添える？付図と一覧表</title>
+    <link href="https://vaynexis.jp/column/survey-use-approval-attachments"/>
+    <id>https://vaynexis.jp/column/survey-use-approval-attachments</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <summary>測量標・測量成果の使用承認申請書に添える付図と、基準点を読み取りにくい場合の一覧表を解説します。基本測量と公共測量で異なる提出先、現地で標識を使う場合と成果のみ使う場合の欄の違い、計画書との照合、提出前の引き継ぎを整理します。</summary>
+  </entry>
+  <entry>
+    <title>公共測量作業規程の承認申請書は何を添える？提出前の書類整理</title>
+    <link href="https://vaynexis.jp/column/public-survey-work-rules-approval-attachments"/>
+    <id>https://vaynexis.jp/column/public-survey-work-rules-approval-attachments</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <summary>公共測量作業規程の承認申請書に添える書類を、国土地理院の案内に沿って整理します。測量計画機関と受託側の役割、準用時の読み替え書類、変更申請との区別、提出先と日程、承認後の控えまで、事務担当者が引き継ぐ際の確認点をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>Claudeを会社で使い始める前に確認すること。TeamとEnterpriseの違い、データの扱い、管理者の決め方</title>
+    <link href="https://vaynexis.jp/column/claude-business-setup"/>
+    <id>https://vaynexis.jp/column/claude-business-setup</id>
+    <published>2026-11-01T00:00:00+09:00</published>
+    <updated>2026-12-01T00:00:00+09:00</updated>
+    <summary>Claudeを会社で使い始める前に、法人向けのTeamとEnterpriseの違い、入力した内容がモデルの学習に使われるか、管理者とメンバーの招待・削除のしかたを、Anthropicの公式ページで確かめてまとめました。社内で決めること5つと確認表つき。</summary>
+  </entry>
+  <entry>
     <title>PowerPoint（パワポ）のスペルチェックをオフにして赤い波線を消すには？Mac も</title>
     <link href="https://vaynexis.jp/column/powerpoint-spell-check-red-underline-off"/>
     <id>https://vaynexis.jp/column/powerpoint-spell-check-red-underline-off</id>
@@ -381,29 +405,5 @@
     <published>2026-11-10T00:00:00+09:00</published>
     <updated>2026-11-19T00:00:00+09:00</updated>
     <summary>公正取引委員会の「委託事業者との取引に関する調査」は、発注元が出した名簿を基に取引先へ協力を依頼する取適法の調査です。調査専用サイトが公式か、通知書の日付ごとの期限、回答内容の扱い、回答義務の案内、事務局の電話番号を確かめます。</summary>
-  </entry>
-  <entry>
-    <title>児童使用許可申請書の書き方と添付書類｜学校長の証明書・同意書・戸籍証明書</title>
-    <link href="https://vaynexis.jp/column/child-employment-permit-school-parent-documents"/>
-    <id>https://vaynexis.jp/column/child-employment-permit-school-parent-documents</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>児童使用許可申請書（年少者労働基準規則様式第1号）の欄の書き方と、添付する戸籍証明書・学校長の証明書・親権者等の同意書、提出先と時期、様式の入手先、許可の対象にならない事業、修学時間を通算した労働時間と深夜の時刻、許可後の備付けを、法令と厚生労働省・労働局の案内で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>適用事業報告とは？書き方・記入例と提出先・期限（様式第23号の2）</title>
-    <link href="https://vaynexis.jp/column/labor-standards-application-report"/>
-    <id>https://vaynexis.jp/column/labor-standards-application-report</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>適用事業報告とは、労働者を使用するに至り労働基準法の適用事業となったときに、所轄の労働基準監督署長へ遅滞なく出す報告です。様式第23号の2の欄（事業の種類・名称・所在地、労働者数の区分、備考の適用年月日、使用者）の書き方を労働局の記載例で示し、手数料、電子申請、同じ時期の労働保険の届出との違いを確かめます。</summary>
-  </entry>
-  <entry>
-    <title>労働者名簿の必要項目と書き方｜社長・役員は載せる？入社時と変更時の手順</title>
-    <link href="https://vaynexis.jp/column/worker-roster-hire-entries-changes"/>
-    <id>https://vaynexis.jp/column/worker-roster-hire-entries-changes</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>労働者名簿に書く必要項目（氏名・生年月日・履歴・性別・住所・従事する業務の種類・雇入の年月日・退職・死亡）と様式第十九号、社長・役員を載せるかについての厚生労働省の通達の考え方、社員名簿や本社一括のシステムで代えるときの条件、入社時と変更時の手順、保存期間を確かめます。</summary>
   </entry>
 </feed>
