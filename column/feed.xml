@@ -4,8 +4,40 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-12-02T00:00:00+09:00</updated>
+  <updated>2026-12-04T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>Gmail（Gメール）の重要マーク（黄色い印）を外す・表示しない方法とスターとの違い</title>
+    <link href="https://vaynexis.jp/column/gmail-hide-importance-markers"/>
+    <id>https://vaynexis.jp/column/gmail-hide-importance-markers</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <summary>Gmail（Gメール）の重要マーク（黄色い印）を外す・表示しない方法を Gmail ヘルプで確かめます。1通ずつクリックで外して学習させる方法、［マークを表示しない］の設定、操作の履歴を使わない設定、スター（星）との違い、スマホのアプリで変えられない点をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>マイナポータルに雇用保険が反映されない・被保険者番号が表示されないときの確認方法</title>
+    <link href="https://vaynexis.jp/column/mynaportal-employment-insurance-number-missing"/>
+    <id>https://vaynexis.jp/column/mynaportal-employment-insurance-number-missing</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <summary>マイナポータルに雇用保険が反映されない、被保険者番号が見られないときの原因と確認方法を、マイナポータルのよくある質問と厚生労働省・ハローワークの資料で確かめます。前職の事業所名が出る場合、被保険者証や照会の回答書で番号を調べる方法、転職で番号が変わるかもまとめます。</summary>
+  </entry>
+  <entry>
+    <title>Googleフォームの回答をCSVでダウンロードする方法｜Excelの文字化け・先頭のゼロ</title>
+    <link href="https://vaynexis.jp/column/google-forms-download-responses-csv"/>
+    <id>https://vaynexis.jp/column/google-forms-download-responses-csv</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <summary>Googleフォームの回答をCSVでダウンロードする方法を公式ヘルプで確かめます。［回答］タブのその他アイコン（︙）から［回答をダウンロード（.csv）］を選ぶ手順、Excelで開くと文字化けするときの読み込み方、電話番号や郵便番号の先頭のゼロを残す設定、1万件を超えたときの並び順の注意をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>Googleフォームで回答者に他の回答の概要を見せない設定は？</title>
+    <link href="https://vaynexis.jp/column/google-forms-response-summary-visibility"/>
+    <id>https://vaynexis.jp/column/google-forms-response-summary-visibility</id>
+    <published>2026-11-09T00:00:00+09:00</published>
+    <updated>2026-12-04T00:00:00+09:00</updated>
+    <summary>Googleフォームで、回答者へ結果の概要を共有する設定を確認します。回答の全文やグラフが見える範囲と、編集担当がフォームや回答先のスプレッドシートを見る権限を区別します。配布前に、回答者側で何を確かめるかもまとめます。</summary>
+  </entry>
   <entry>
     <title>経理を整え、利益と資金繰りを見える化｜nicommune株式会社の伴走型支援</title>
     <link href="https://vaynexis.jp/column/partner-nicommune-cloud-accounting"/>
@@ -373,37 +405,5 @@
     <published>2026-11-10T00:00:00+09:00</published>
     <updated>2026-11-19T00:00:00+09:00</updated>
     <summary>測量業の「財務に関する報告書」は、測量法第55条の8により、登録を受けている測量業者が毎事業年度終了の日から3か月以内に、営業経歴書・納税証明書などと一緒に出す書類です。法人は会社の貸借対照表・損益計算書のコピーで足りる点、人数の書面の要否、営業経歴書の対象業務、提出先を国土交通省の案内で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>Googleカレンダーの自動辞退の設定｜［不在］で休暇中の会議を自動で断る手順</title>
-    <link href="https://vaynexis.jp/column/google-calendar-out-of-office-auto-decline"/>
-    <id>https://vaynexis.jp/column/google-calendar-out-of-office-auto-decline</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>Googleカレンダーの自動辞退は、仕事用・学校用アカウントで［作成］→［不在］から不在の予定を作ると、その時間帯に設定された会議がすべて辞退される機能です。不在の日付と時間、繰り返し、辞退の設定と辞退メッセージ、Gmail へのステータス表示、主催者側での返答の見え方を確かめます。</summary>
-  </entry>
-  <entry>
-    <title>Googleフォーム「回答の編集を許可する」とは？送信後に回答を直せる設定と確認</title>
-    <link href="https://vaynexis.jp/column/google-forms-allow-respondents-edit-responses"/>
-    <id>https://vaynexis.jp/column/google-forms-allow-respondents-edit-responses</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>Googleフォームの［回答の編集を許可する］は、送信済みの回答を回答者自身が編集できるようにする設定です。［設定］→［回答］から有効にする手順、送信後の考えの変更や予約時間の再調整などの使いどころ、回答を1回に制限するときのログイン、受け手が直した内容を確かめる方法を、Google のヘルプで確かめます。</summary>
-  </entry>
-  <entry>
-    <title>適用事業所関係事項確認（申請）書の書き方と記入例｜提出先・添付書類</title>
-    <link href="https://vaynexis.jp/column/social-insurance-covered-office-certificate-application"/>
-    <id>https://vaynexis.jp/column/social-insurance-covered-office-certificate-application</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>健康保険・厚生年金保険の適用事業所であることの確認書は、「適用事業所関係事項確認（申請）書」で年金事務所に申請します。申請者欄・申請事由・確認申請事項（新規適用年月日・被保険者数・その他）の書き方と記入例、表題の直し方、提出先・提出方法・添付書類、適用事業所検索システムとの違いを、日本年金機構の様式で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>Googleスライドで写真を丸くする方法｜図形に合わせて形を変える手順と枠線</title>
-    <link href="https://vaynexis.jp/column/google-slides-mask-photo-circle"/>
-    <id>https://vaynexis.jp/column/google-slides-mask-photo-circle</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>Googleスライドで写真を丸くするには、画像を選んで切り抜きアイコンの横の下矢印から図形を選ぶ「マスク処理」を使います。写真の形を変える手順、楕円にならないようにアスペクト比を固定する方法、丸い枠線の付け方、明るさの調整と元に戻す方法、Googleドキュメントでは案内が違う点を、Google のヘルプで確かめます。</summary>
   </entry>
 </feed>

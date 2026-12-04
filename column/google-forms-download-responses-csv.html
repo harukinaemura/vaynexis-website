@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Googleフォームで「回答をダウンロード（.csv）」するには｜Vaynexis</title>
-  <meta name="description" content="回答を手元のファイルに保存したい事務担当者向けに、ダウンロードの操作と保存後の確認を整理します。対象の取り違え、時刻順の思い込み、表計算ソフトでの値の変化を分けて確認し、保存したままの控えと加工用のデータを引き継ぐまでの進め方を紹介します。">
+  <title>Googleフォームの回答をCSVでダウンロードする方法｜Excelの文字化け・先頭のゼロ｜Vaynexis</title>
+  <meta name="description" content="Googleフォームの回答をCSVでダウンロードする方法を公式ヘルプで確かめます。［回答］タブのその他アイコン（︙）から［回答をダウンロード（.csv）］を選ぶ手順、Excelで開くと文字化けするときの読み込み方、電話番号や郵便番号の先頭のゼロを残す設定、1万件を超えたときの並び順の注意をまとめます。">
   <meta name="theme-color" content="#f4f6fa">
   <meta name="robots" content="index,follow">
-  <meta property="og:title" content="Googleフォームで「回答をダウンロード（.csv）」するには｜Vaynexis">
-  <meta property="og:description" content="回答を手元のファイルに保存したい事務担当者向けに、ダウンロードの操作と保存後の確認を整理します。対象の取り違え、時刻順の思い込み、表計算ソフトでの値の変化を分けて確認し、保存したままの控えと加工用のデータを引き継ぐまでの進め方を紹介します。">
+  <meta property="og:title" content="Googleフォームの回答をCSVでダウンロードする方法｜Excelの文字化け・先頭のゼロ｜Vaynexis">
+  <meta property="og:description" content="Googleフォームの回答をCSVでダウンロードする方法を公式ヘルプで確かめます。［回答］タブのその他アイコン（︙）から［回答をダウンロード（.csv）］を選ぶ手順、Excelで開くと文字化けするときの読み込み方、電話番号や郵便番号の先頭のゼロを残す設定、1万件を超えたときの並び順の注意をまとめます。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://vaynexis.jp/column/google-forms-download-responses-csv">
   <meta property="og:image" content="https://vaynexis.jp/assets/og-image.png">
@@ -30,8 +30,8 @@
   <link rel="stylesheet" href="/assets/renewal-guides.css">
   <link rel="stylesheet" href="/assets/inner-navigation.css">
   <link rel="stylesheet" href="/assets/column.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Googleフォームで「回答をダウンロード（.csv）」するには","description":"回答を手元のファイルに保存したい事務担当者向けに、ダウンロードの操作と保存後の確認を整理します。対象の取り違え、時刻順の思い込み、表計算ソフトでの値の変化を分けて確認し、保存したままの控えと加工用のデータを引き継ぐまでの進め方を紹介します。","datePublished":"2026-11-16","dateModified":"2026-11-16","inLanguage":"ja","author":{"@type":"Organization","name":"合同会社Vaynexis","url":"https://vaynexis.jp/company"},"publisher":{"@type":"Organization","name":"合同会社Vaynexis","url":"https://vaynexis.jp/"},"image":"https://vaynexis.jp/assets/og-image.png","mainEntityOfPage":"https://vaynexis.jp/column/google-forms-download-responses-csv"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://vaynexis.jp/"},{"@type":"ListItem","position":2,"name":"コラム","item":"https://vaynexis.jp/column"},{"@type":"ListItem","position":3,"name":"Googleフォームの設定","item":"https://vaynexis.jp/column/topics/google-forms"},{"@type":"ListItem","position":4,"name":"Googleフォームで「回答をダウンロード（.csv）」する","item":"https://vaynexis.jp/column/google-forms-download-responses-csv"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Googleフォームの回答をCSVでダウンロードする方法｜Excelの文字化け・先頭のゼロ","description":"Googleフォームの回答をCSVでダウンロードする方法を公式ヘルプで確かめます。［回答］タブのその他アイコン（︙）から［回答をダウンロード（.csv）］を選ぶ手順、Excelで開くと文字化けするときの読み込み方、電話番号や郵便番号の先頭のゼロを残す設定、1万件を超えたときの並び順の注意をまとめます。","datePublished":"2026-11-16","dateModified":"2026-12-04","inLanguage":"ja","author":{"@type":"Organization","name":"合同会社Vaynexis","url":"https://vaynexis.jp/company"},"publisher":{"@type":"Organization","name":"合同会社Vaynexis","url":"https://vaynexis.jp/"},"image":"https://vaynexis.jp/assets/og-image.png","mainEntityOfPage":"https://vaynexis.jp/column/google-forms-download-responses-csv"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://vaynexis.jp/"},{"@type":"ListItem","position":2,"name":"コラム","item":"https://vaynexis.jp/column"},{"@type":"ListItem","position":3,"name":"Googleフォームの設定","item":"https://vaynexis.jp/column/topics/google-forms"},{"@type":"ListItem","position":4,"name":"Googleフォームの回答をCSVでダウンロードする方法","item":"https://vaynexis.jp/column/google-forms-download-responses-csv"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ</a>
@@ -65,77 +65,74 @@
 </nav>
 <main id="main">
 <article lang="ja" aria-labelledby="col-title">
-  <nav class="crumbs" aria-label="パンくずリスト"><div class="wrap"><ol><li><a href="/">トップ</a></li><li><a href="/column">コラム</a></li><li><a href="/column/topics/google-forms">Googleフォームの設定</a></li><li aria-current="page">Googleフォームで「回答をダウンロード（.csv）」する</li></ol></div></nav>
+  <nav class="crumbs" aria-label="パンくずリスト"><div class="wrap"><ol><li><a href="/">トップ</a></li><li><a href="/column">コラム</a></li><li><a href="/column/topics/google-forms">Googleフォームの設定</a></li><li aria-current="page">Googleフォームの回答をCSVでダウンロードする方法</li></ol></div></nav>
   <header class="sec"><div class="wrap">
-    <h1 class="h1" id="col-title">Googleフォームで「回答をダウンロード（.csv）」するには</h1>
-    <div class="col-key"><p class="col-key__label">要点</p><p>Googleフォームの回答は、上部の［回答］からその他アイコンを開き、［回答をダウンロード（.csv）］を選んで保存します。保存したあとは、対象の内容、並び順、文字や番号の読み取りを確かめ、元の控えを残してから加工に進むとよいです。</p></div>
-    <p class="col-meta">公開：2026年11月16日／情報の確認日：2026年11月16日（出典はこの記事の最後）</p>
-    <p>集計用にGoogle フォームの回答を手元へ保存するなら、上部の［回答］から［回答をダウンロード（.csv）］へ進み、保存後に対象範囲・日時・番号の表記を照合します。</p>
-    <p>公式ページ・公式ヘルプなどの一次資料を2026年11月16日に確かめました。機能や制度は変わることがあるので、使う前に各ページで最新の状態を確認してください。法律・税務・労務の判断や、効果を約束するものではありません。</p>
-    <p class="notice">例は説明のための架空の例です。確認表や記録項目は当社の整理です。公式機関が示す様式ではありません。</p>
+    <h1 class="h1" id="col-title">Googleフォームの回答をCSVでダウンロードする方法｜Excelの文字化け・先頭のゼロ</h1>
+    <div class="col-key"><p class="col-key__label">要点</p><p>Googleフォームの回答は、フォームを開いて上部の［回答］をクリックし、その他アイコン（︙）から［回答をダウンロード（.csv）］をクリックすると、すべての回答を CSV 形式でダウンロードできます。Excel で開いて日本語が文字化けするときは、［データ］タブの［テキストまたは CSV から］で読み込み、プレビューの［ファイルの配信元］で文字セットを選びます。Microsoft は、UTF-8 の CSV ファイルは BOM 付きで保存されていれば通常どおり開けると説明しています。電話番号や郵便番号の先頭のゼロは Excel が自動で削除することがあり、消えたゼロは書式設定では戻らないので、読み込むときに番号の列を［テキスト］にするか、［自動データ変換］の設定を変えてから開きます。</p></div>
+    <p class="col-meta">公開：2026年11月16日／更新：2026年12月4日／情報の確認日：2026年12月4日（出典はこの記事の最後）</p>
+    <p>Googleフォームに集まった回答を CSV ファイルでダウンロードしたい、ダウンロードした CSV を Excel で開いたら文字化けした、電話番号や郵便番号の先頭の 0 が消えた、というときの手順を、Google ドキュメント エディタ ヘルプと Microsoft サポートで確かめます。ダウンロードの場所に加えて、Excel での開き方と番号の列の読み込み方、回答が多いフォームの並び順の注意までを扱います。</p>
+    <p>公式ページ・公式ヘルプなどの一次資料を2026年12月4日に確かめました。機能や画面は変わることがあるので、使う前に各ページで最新の状態を確認してください。法律・税務・労務の判断や、効果を約束するものではありません。</p>
+    <p class="notice">表の例は説明のための架空の例です。ダウンロードしたままの CSV を上書きせずに残す考え方、番号の列と金額の列を分けて読み込む考え方、回答を削除する前に CSV を開いて件数を確かめる順番、読み込み方を引き継ぎのメモに残す考え方、確認表は当社の整理であり、Google や Microsoft の手順として示されたものではありません。</p>
   </div></header>
 
   <nav aria-label="この記事の内容"><div class="wrap">
     <ol>
-      <li><a href="#s1">対象のフォームを開き、回答のメニューへ進む</a></li>
-      <li><a href="#s2">保存する範囲と時刻の並びを取り違えない</a></li>
-      <li><a href="#s3">開いたときの値の変化を、保存失敗と分ける</a></li>
-      <li><a href="#s4">保存したままの控えと、加工用の写しを分ける</a></li>
-      <li><a href="#s5">引き継ぐ前に、内容と作業の状態を確かめる</a></li>
+      <li><a href="#s1">回答をCSVでダウンロードする手順：［回答］→ その他（︙）→［回答をダウンロード（.csv）］</a></li>
+      <li><a href="#s2">Excel で開くと文字化けする：［テキストまたは CSV から］で文字セットを選んで読み込む</a></li>
+      <li><a href="#s3">電話番号・郵便番号の先頭のゼロや長い数字が消えるとき：番号の列を［テキスト］で読み込む</a></li>
+      <li><a href="#s4">並び順と回答数：1万件を超えると時刻順に並ばないことがある</a></li>
+      <li><a href="#s5">ダウンロードしたままの CSV を残して、読み込み直せるようにする</a></li>
       <li><a href="#check">確認表</a></li>
       <li><a href="#consult">自社の事務の手順まで形にしたいとき</a></li>
     </ol>
   </div></nav>
 
   <section class="sec" id="s1" aria-labelledby="s1-title"><div class="wrap">
-    <h2 class="h2" id="s1-title">1．対象のフォームを開き、回答のメニューへ進む</h2>
-    <p>確認日：2026-11-16</p>
-    <p>Googleのパソコン向け案内では、作成したGoogleフォームはGoogleドライブに保存されます。</p>
-    <p>似た名前のものがある場合は、質問の内容まで見て、保存したい対象と一致しているかを照合します。回答を集める目的や集計対象が違う控えを、取り違えないためです。</p>
-    <p>対象のフォームを開いたら、フォーム上部の［回答］をクリックします。続いてその他アイコンから［回答をダウンロード（.csv）］を選びます。</p>
-    <p>操作を終えたら、保存した場所でファイルを見つけ、内容を開くところまでを確認の区切りにします。</p>
-    <p>メニューを選べたことと、後から使える控えが手元にあることは分けて確かめます。画面の切り替わりだけで終了とせず、目的の回答が読めるかを確認しておくと、引き継ぎ時に保存先を探し直す手間を抑えられます。</p>
+    <h2 class="h2" id="s1-title">1．回答をCSVでダウンロードする手順：［回答］→ その他（︙）→［回答をダウンロード（.csv）］</h2>
+    <p>確認日：2026年12月4日</p>
+    <div class="tbl"><table class="stack"><thead><tr><th scope="col">順番</th><th scope="col">操作（ヘルプの表記）</th></tr></thead><tbody><tr><td data-label="順番">1</td><td data-label="操作（ヘルプの表記）">Google フォームでフォームを開く</td></tr><tr><td data-label="順番">2</td><td data-label="操作（ヘルプの表記）">フォームの上部にある［回答］をクリックする</td></tr><tr><td data-label="順番">3</td><td data-label="操作（ヘルプの表記）">その他アイコン（︙）をクリックする</td></tr><tr><td data-label="順番">4</td><td data-label="操作（ヘルプの表記）">［回答をダウンロード（.csv）］をクリックする</td></tr></tbody></table></div>
+    <p>Google ドキュメント エディタ ヘルプ「フォームの回答を表示、管理する」の「すべての回答を CSV 形式でダウンロードする」の手順です。その他アイコンは、ヘルプの画像では縦に3つの点が並んだアイコンです。見出しのとおり、この操作でダウンロードするのはすべての回答で、期間や一部の回答だけを選んでダウンロードする手順は、このヘルプには書かれていません。</p>
+    <p>CSV は、Microsoft サポートの説明では、通常テキストの各フィールドをコンマ（,）で区切ったテキスト ファイルです。Excel で開けるほか、Google スプレッドシートでも上部の［ファイル］→［インポート］で .csv を読み込めます。Excel でそのまま開いて、日本語が文字化けして見えたときや、番号の先頭のゼロが消えたときの読み込み方は、次の2つの節で見ます。</p>
+    <p>回答を一度、手元のファイルとして保存するならこの CSV のダウンロード、回答をつないだ Google スプレッドシートに集め続けるなら「<a href="/column/google-forms-responses-existing-sheet">Googleフォームの回答を既存の表に保存する手順</a>」の記事です。Google のヘルプ「フォームの回答の保存先を選択する」によると、回答はリンクした Google スプレッドシートに保存することもでき、リンクを解除すると、新しい回答はスプレッドシートに送信されなくなります。</p>
   </div></section>
 
   <section class="sec" id="s2" aria-labelledby="s2-title"><div class="wrap">
-    <h2 class="h2" id="s2-title">2．保存する範囲と時刻の並びを取り違えない</h2>
-    <p>Googleのヘルプでは、この操作はすべての回答をCSV形式でダウンロードする手順として案内されています。</p>
-    <p>対象期間を絞った資料が必要なときは、保存したままの控えを残し、加工用の写しで対象を選ぶ運用にするとよいです。切り出した結果だけを控えにすると、後で除外した内容を調べる際に、どこまでが元の状態か分かりにくくなります。</p>
-    <p>Googleの回答数の上限に関する案内では、CSVでダウンロードした回答が送信時のタイムスタンプ順に並んでいない場合、回答数が1万件を超えていることが原因として考えられると説明しています。</p>
-    <p>そのため、先頭と末尾だけを見て集計期間を判断するより、日時の値を確かめてから対象を決める扱いが適しています。見た目の順序を受付順と読み替えず、何を基準に並べた資料かを明らかにします。</p>
-    <p>時刻で整理する資料では、担当者の判断を付け加えた列と、受け取った内容との対応も保ちます。並べ直す前後で、記述内容と判断が同じ回答に対応しているかを見比べるとよいです。集計対象を外した理由も別に控えておくと、対象範囲を説明しやすくなります。</p>
+    <h2 class="h2" id="s2-title">2．Excel で開くと文字化けする：［テキストまたは CSV から］で文字セットを選んで読み込む</h2>
+    <p>ダウンロードした CSV を Excel の［ファイル］→［開く］でそのまま開くと、Excel は自動的にファイルを開き、新しいブックにデータを表示します。Microsoft サポートの「テキスト (.txt または .csv) ファイルのインポートまたはエクスポート」によると、このとき Excel は、現在の既定のデータの書式設定を使って、各列の読み込み方を解釈します。一方、Google のヘルプには、ダウンロードされる CSV の文字コード（UTF-8 か、BOM が付くか）は書かれていません。質問や回答の日本語が読めない記号の並びで表示されたときは、開き方を変えて読み直します。</p>
+    <p>Microsoft サポートの「Excel で CSV UTF-8 ファイルを正しく開くには」は、UTF-8 でエンコードされた CSV ファイルは、BOM（バイト オーダー マーク）付きで保存されていれば通常どおり開けるとし、それ以外の場合の開き方として、［データの取得］から Power Query で読み込む方法と、［テキストからデータを取得］でテキスト インポート ウィザードを開く方法を挙げています。Power Query で読み込む手順は次のとおりです。</p>
+    <div class="tbl"><table class="stack"><thead><tr><th scope="col">順番</th><th scope="col">操作（ヘルプの表記）</th></tr></thead><tbody><tr><td data-label="順番">1</td><td data-label="操作（ヘルプの表記）">Excel の［データ］タブで、［データの取得 &amp; 変換］グループの［テキストまたは CSV から］をクリックする</td></tr><tr><td data-label="順番">2</td><td data-label="操作（ヘルプの表記）">［データのインポート］ダイアログで、ダウンロードした CSV を見つけてダブルクリックし、［インポート］をクリックする</td></tr><tr><td data-label="順番">3</td><td data-label="操作（ヘルプの表記）">プレビューの［ファイルの配信元］で、ファイルの文字セットを選び、日本語が読めるかをプレビューで確かめる</td></tr><tr><td data-label="順番">4</td><td data-label="操作（ヘルプの表記）">番号の列があれば次の節のとおりデータ型を決め、［読み込み］で新しいワークシートに読み込む</td></tr></tbody></table></div>
+    <p>Microsoft Learn の Power Query の「テキスト/CSV」の説明によると、［ファイルの配信元］（ヘルプの表記）のドロップダウンでは、ファイルの生成に使われた文字セットを選べます。文字セットは推論されず、UTF-8 は UTF-8 BOM で始まる場合にだけ推論される、と書かれています。BOM の無い UTF-8 のファイルであれば、ここで自分で UTF-8 を選ぶことになります。推論が正しくない可能性があるため、読み込む前に設定を見直すようにとも書かれています。</p>
+    <p>テキスト インポート ウィザードで読み込む場合も、手順 1/3 の［ファイルの配信元］でテキスト ファイルの文字セットを選びます。Microsoft は、コンピューターで使っている文字セットと違う文字セットでファイルが作られたと分かっている場合は、この設定をその文字セットに合わせて変える必要がある、と説明しています。ファイル名の拡張子を .csv から .txt に変えてから開くと、Excel でテキスト インポート ウィザードを強制的に実行できる、とも書かれています。</p>
   </div></section>
 
   <section class="sec" id="s3" aria-labelledby="s3-title"><div class="wrap">
-    <h2 class="h2" id="s3-title">3．開いたときの値の変化を、保存失敗と分ける</h2>
-    <p>Microsoftの読み込みヘルプは、適用先としてExcel for Microsoft 365、Excel 2024、Excel 2021、Excel 2019、Excel 2016を挙げています。ここでは、このヘルプが挙げる版でCSVを開く場合を扱います。この案内では、Excelで.csvファイルを開く際は、現在の既定のデータの書式設定によって各列の読み込み方が解釈されます。</p>
-    <p>見た目に違いがある場合は、保存した内容と、開く際の解釈を切り分けて確認します。</p>
-    <p>Microsoftは、書式設定より前に削除された先頭のゼロは復元されないと説明しています。</p>
-    <p>番号の桁や表記を後から推測して補うより、保存したままの控えに戻って値を照合する進め方が適しています。電話や管理用の番号は、計算のための値か、表記をそのまま使う値かも区別するとよいです。</p>
-    <p>UTF-8でエンコードされたCSVファイルをExcelで開く場合については、Microsoftが、BOM（バイト オーダー マーク）付きなら通常どおり開けると案内しています。それ以外の開き方として［テキストからデータを取得］も挙げています。</p>
-    <p>読み込み方法を変えるときも、元の控えを上書きせず、同じ内容がどう表示されるかを比較します。見えた文字を手作業で直す前に、開き方の違いであるかを整理する順序です。</p>
+    <h2 class="h2" id="s3-title">3．電話番号・郵便番号の先頭のゼロや長い数字が消えるとき：番号の列を［テキスト］で読み込む</h2>
+    <p>Microsoft サポートの「先頭のゼロおよび大きい数値の保持」によると、Excel は 00123 のような先頭のゼロを自動的に削除し、大きな数値を 1.23E+15 のような指数表記に変えます。例として、電話番号、製品コード、アカウント番号、郵便番号などが挙がっています。「自動データ変換を設定する」でも、Excel は .csv ファイルを開いたときなどに自動的にデータを変換し、既定では 00123 は数値 123 に変換される、と説明されています。フォームで会員番号や郵便番号を数字だけで答えてもらった場合は、この変換に気をつけます。</p>
+    <p>気をつけたいのは、消えたゼロが後から戻らないことです。同じページには、書式設定する前に削除された先頭のゼロは復元されない、とあります。開いた後でセルの表示形式を変えても元の番号には戻らないので、ダウンロードした CSV から、番号の列を文字列にして読み込み直します。読み込み方は次の4つです。</p>
+    <div class="tbl"><table class="stack"><thead><tr><th scope="col">読み込み方</th><th scope="col">操作（ヘルプの表記）</th><th scope="col">効く場面・注意</th></tr></thead><tbody><tr><td data-label="読み込み方">Power Query で番号の列だけテキストにする</td><td data-label="操作（ヘルプの表記）">［データ］→［テキスト/CSV から］→ プレビューの［データの変換］（ヘルプによっては［編集］）→ 列見出しを選び［ホーム］→［変換］→［データ型］→［テキスト］→［列の種類の変更］で［現在を置換］→［閉じる &amp; 読み込む］</td><td data-label="効く場面・注意">必要な列だけ文字列にできる。Ctrl キーを押しながら左クリックで複数の列を選べる</td></tr><tr><td data-label="読み込み方">プレビューでデータ型の検出をやめる</td><td data-label="操作（ヘルプの表記）">プレビューの最後のドロップダウン（データ型検出の処理方法）で、自動データ型検出をオフにする</td><td data-label="効く場面・注意">すべての列が既定の「テキスト」になる。金額や点数の列も文字列になる</td></tr><tr><td data-label="読み込み方">テキスト インポート ウィザード</td><td data-label="操作（ヘルプの表記）">手順 3/3 の［列のデータ形式］で、番号の列を選んで［テキスト］</td><td data-label="効く場面・注意">下位互換のための従来の機能。［ファイル］→［オプション］→［データ］で［テキストから(レガシ)］を選ぶと使える</td></tr><tr><td data-label="読み込み方">自動データ変換の設定</td><td data-label="操作（ヘルプの表記）">［ファイル］→［オプション］→［データ］→［自動データ変換］で、「数値テキストから先頭のゼロを削除し、数値に変換します」をオフ</td><td data-label="効く場面・注意">CSV をそのまま開くときの変換を変える。適用先は Excel for Microsoft 365・Excel 2024 など。Power Query で読み込むデータには直接影響しない</td></tr></tbody></table></div>
+    <p>Power Query で列ごとに決める方法は、Microsoft が先頭のゼロを残す方法として案内しているものです。プレビューのデータ型の検出については、Microsoft Learn に、最初の 200 行かデータ セット全体で検出するかを選べ、自動データ型検出をオフにしてすべての列を既定の「テキスト」にすることもできる、とあります。自動データ変換の設定は、Mac では［Excel］→［環境設定］→［編集］タブの［自動データ変換］にあります。</p>
+    <p>16 桁以上の番号にも注意します。Excel の有効桁数は最大 15 桁で、16 桁以上の数値は 15 桁を超える部分がゼロに切り捨てられ、16 桁以上の番号コードはテキスト形式にする必要があります。［自動データ変換］の「長い数値の最初の 15 桁を保持し、指数形式で表示します」をオフにすると、16 桁以上の数値データを文字列として格納し、すべての数字を保持する、と説明されています。ただし、文字列として保存した数値データは算術演算で使用できない場合があるので、点数や金額など計算に使う列まで文字列にしないよう、列ごとに分けて決めます。</p>
   </div></section>
 
   <section class="sec" id="s4" aria-labelledby="s4-title"><div class="wrap">
-    <h2 class="h2" id="s4-title">4．保存したままの控えと、加工用の写しを分ける</h2>
-    <p>社内の研修希望を集めた後、担当者が希望区分別に整理する場面を考えます。保存の目的が控えを残すことなのか、集計資料を作ることなのかによって、作業の終わりを分ける考え方です。</p>
-    <div class="tbl"><table class="stack"><thead><tr><th scope="col">残すもの</th><th scope="col">短い例</th><th scope="col">用途</th></tr></thead><tbody><tr><td data-label="残すもの">保存したままの控え</td><td data-label="短い例">研修希望_取得時の控え</td><td data-label="用途">回答内容を後から照合する</td></tr><tr><td data-label="残すもの">加工用の写し</td><td data-label="短い例">研修希望_区分別の整理</td><td data-label="用途">集計対象の選択や整理を行う</td></tr><tr><td data-label="残すもの">引き継ぎのメモ</td><td data-label="短い例">対象・取得時点・除外の理由</td><td data-label="用途">受け取る人が対象範囲を理解する</td></tr></tbody></table></div>
-    <p>受け取った内容まで戻れる状態を残すことが、控えを分ける狙いです。加工用の写しに説明を書き足す際も、回答者が書いた内容と、事務担当者が判断した内容が混ざらないように扱います。</p>
-    <p>保存先の名前だけで対象が伝わらない場合は、何の回答をどの時点で取り出したものかをメモに添えます。加工の途中で保留になった内容も残しておくと、後任者が完成済みの集計と途中の資料を取り違えにくくなります。</p>
+    <h2 class="h2" id="s4-title">4．並び順と回答数：1万件を超えると時刻順に並ばないことがある</h2>
+    <p>Google のヘルプには、回答を CSV ファイルでダウンロードした際に、送信時のタイムスタンプ順に並んでいない場合は、回答数が 1 万件を超えていることが原因として考えられる、とあります。先頭と末尾の行だけで受付の最初と最後を判断せず、並べ替えてから受付の範囲を確かめます。ヘルプは、CSV ファイルをインポートした後に Google スプレッドシートで並べ替えられる、とも書いています。</p>
+    <p>回答の多いフォームには上限もあります。ヘルプによると、2026 年 9 月より Google フォームにデータと回答に関する新しい上限が適用され、1 つのフォームにつき回答は最大 50 万件、合計保存容量は最大 1 GB までです。上限に達した後も回答の受け付けを続けるには、フォームのオーナーが既存の回答をダウンロードして削除する必要があり、その前に新規の回答の受け付けを停止することが勧められています。フォームから回答を削除した場合は元に戻せないので、ダウンロードした CSV が開けて、件数がそろっていることを確かめてから削除に進みます。</p>
+    <p>スプレッドシートにつないでいるフォームでは、フォームの回答がスプレッドシートに同期されない場合、回答数が 10 万件を超えていることが原因として考えられる、ともヘルプにあります。フォームの特定の機能が想定どおりに動かない場合でも、フォームは引き続き回答を受け付けることができ、それらの回答は CSV ファイルとしてダウンロードできる、と説明されています。</p>
   </div></section>
 
   <section class="sec" id="s5" aria-labelledby="s5-title"><div class="wrap">
-    <h2 class="h2" id="s5-title">5．引き継ぐ前に、内容と作業の状態を確かめる</h2>
-    <p>照合は、質問の見出しと回答の内容の対応、日時の範囲、番号の表記という順に進めると整理しやすくなります。似た質問が並んでいる場合は、列の位置だけで内容を決めず、見出しを読んで確かめる扱いが適しています。件数を比べるときは、見出しを回答に含めていないかも確認の対象です。</p>
-    <p>作業をやり直した場合は、先に取得した控えと取り直した控えを区別します。どちらを集計の元にするかが曖昧なまま加工すると、修正が必要になったときに、どの内容へ戻るかを判断しにくくなります。渡す資料には、採用した控えと、加工済みの部分が分かる短いメモを添えるとよいです。</p>
-    <p>保存できない、内容が欠けて見えるといった場合も、元の回答を消す作業や、設定を変える作業へ直ちに進めず、止まった操作と画面の文言を控えます。保存までの問題か、開いた後の表示の問題かを分けて管理担当者へ伝えると、確認すべき場所を共有できます。</p>
-    <p>事務の手間を洗い出すなら、取得後の照合と加工のどちらに手作業が残るかを分けて、<a href="/ai">AIを業務に取り入れる進め方</a>を考えるとよいです。元の控えを保つ範囲と、人が確認する箇所を先に決めておくと、任せたい作業の内容を整理できます。</p>
+    <h2 class="h2" id="s5-title">5．ダウンロードしたままの CSV を残して、読み込み直せるようにする</h2>
+    <p>前の節のとおり、Excel で一度消えた先頭のゼロは、書式設定では戻りません。読み込み方を変えてやり直せるように、ダウンロードしたままの CSV は上書きせずに残し、並べ替えや絞り込みは別のブックで行う、と分けておきます。社内の研修希望を集めた場面なら、次のように分けます。</p>
+    <div class="tbl"><table class="stack"><thead><tr><th scope="col">残すもの</th><th scope="col">短い例（架空）</th><th scope="col">使う場面</th></tr></thead><tbody><tr><td data-label="残すもの">ダウンロードしたままの CSV</td><td data-label="短い例（架空）">研修希望_回答_12月4日ダウンロード</td><td data-label="使う場面">文字化けや先頭のゼロに気づいたときに読み込み直す・件数を照合する</td></tr><tr><td data-label="残すもの">加工用のブック</td><td data-label="短い例（架空）">研修希望_区分別の整理</td><td data-label="使う場面">並べ替え・絞り込み・集計</td></tr><tr><td data-label="残すもの">引き継ぎのメモ</td><td data-label="短い例（架空）">ダウンロードした日時・読み込み方・テキストにした列・除外の理由</td><td data-label="使う場面">後任者が同じ形で開き直す</td></tr></tbody></table></div>
+    <p>受付の途中でダウンロードし直したときは、どちらのファイルを集計の元にしたかをメモに残します。［テキストまたは CSV から］で読み込んだこと、どの列をテキストにしたかも書いておくと、次に担当する人が同じ形で開けます。</p>
+    <p>事務の手間を洗い出すなら、ダウンロード後の読み込みと照合のどこに手作業が残るかを分けて、<a href="/ai">AIを業務に取り入れる進め方</a>を考えるとよいです。元のファイルを残す範囲と、人が確かめる箇所を先に決めておくと、任せたい作業を整理しやすくなります。</p>
   </div></section>
 
   <section class="sec" id="check" aria-labelledby="check-title"><div class="wrap">
     <h2 class="h2" id="check-title">6．確認表</h2>
     <p>公開・共有の前に、この表で確かめます。</p>
-    <div class="tbl col-check"><table class="stack"><thead><tr><th scope="col">確認</th><th scope="col">確かめること</th></tr></thead><tbody><tr><td data-label="確認">□</td><td data-label="確かめること">保存したい対象と、開いた質問の内容を照合したか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">保存先でファイルを見つけ、内容まで開いて確認したか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">日時の値を見て、集計する範囲を確かめたか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">質問の見出しと回答内容、番号の表記が対応しているか確認したか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">保存したままの控えを、加工用の写しと区別したか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">採用した控えと加工の状態を、引き継ぎのメモに残したか</td></tr></tbody></table></div>
+    <div class="tbl col-check"><table class="stack"><thead><tr><th scope="col">確認</th><th scope="col">確かめること</th></tr></thead><tbody><tr><td data-label="確認">□</td><td data-label="確かめること">［回答］→ その他アイコン（︙）→［回答をダウンロード（.csv）］で、すべての回答をダウンロードしたか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">1回ファイルで保存するのか、スプレッドシートに集め続けるのかを決めたか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">Excel で文字化けしたとき、［テキストまたは CSV から］で読み込み、［ファイルの配信元］を見たか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">電話番号・郵便番号・会員番号の列を［テキスト］で読み込み、先頭のゼロが残っているか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">16 桁以上の番号が指数表記や末尾のゼロに変わっていないか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">1万件を超えるフォームで、並べ替えてから受付の範囲を確かめたか</td></tr><tr><td data-label="確認">□</td><td data-label="確かめること">ダウンロードしたままの CSV を上書きせずに残し、読み込み方をメモしたか</td></tr></tbody></table></div>
   </div></section>
 
   <section class="sec" id="consult" aria-labelledby="consult-title"><div class="wrap">
@@ -145,13 +142,17 @@
   </div></section>
 
   <section class="sec col-foot" aria-label="出典と関連する記事"><div class="wrap">
-    <h2 class="h3">出典（確認日：2026年11月16日）</h2>
+    <h2 class="h3">出典（確認日：2026年12月4日）</h2>
     <ul class="col-src">
-      <li><a href="https://support.google.com/docs/answer/6281888?hl=ja" rel="noopener" target="_blank">Google フォームの使い方 - パソコン</a>：作成したフォームの保存場所</li>
-      <li><a href="https://support.google.com/docs/answer/139706?hl=ja" rel="noopener" target="_blank">フォームの回答を表示、管理する</a>：回答のダウンロード操作、全回答の対象、並び順の注意</li>
-      <li><a href="https://support.microsoft.com/ja-jp/excel/get-started/import-or-export-text-txt-or-csv-files" rel="noopener" target="_blank">テキスト (.txt または .csv) ファイルのインポートまたはエクスポート</a>：読み込みの適用先と、既定の書式による列の解釈</li>
-      <li><a href="https://support.microsoft.com/ja-jp/excel/keeping-leading-zeros-and-large-numbers" rel="noopener" target="_blank">先頭のゼロおよび大きい数値の保持</a>：表示形式の変更では削除済みの先頭のゼロが戻らないこと</li>
-      <li><a href="https://support.microsoft.com/ja-jp/excel/opening-csv-utf-8-files-correctly-in-excel" rel="noopener" target="_blank">Excel で CSV UTF-8 ファイルを正しく開くには</a>：テキストとして取得する別の開き方</li>
+      <li><a href="https://support.google.com/docs/answer/139706?hl=ja" rel="noopener" target="_blank">フォームの回答を表示、管理する（Google ドキュメント エディタ ヘルプ）</a>：すべての回答を CSV 形式でダウンロードする手順（［回答］→その他アイコン→［回答をダウンロード（.csv）］）、1万件を超えたときの並び順、2026年9月からの回答数・容量の上限、上限に達したときのダウンロードと削除、10万件を超えたときのスプレッドシートへの同期</li>
+      <li><a href="https://support.google.com/docs/answer/2917686?hl=ja" rel="noopener" target="_blank">フォームの回答の保存先を選択する（Google ドキュメント エディタ ヘルプ）</a>：回答をリンクした Google スプレッドシートに保存できること、リンクを解除すると新しい回答はスプレッドシートに送信されないこと、フォームから削除した回答は元に戻せないこと</li>
+      <li><a href="https://support.google.com/docs/answer/40608?hl=ja" rel="noopener" target="_blank">データセットとスプレッドシートを読み込む（Google ドキュメント エディタ ヘルプ）</a>：Google スプレッドシートの［ファイル］→［インポート］で .csv を読み込めること</li>
+      <li><a href="https://support.microsoft.com/ja-jp/excel/get-started/import-or-export-text-txt-or-csv-files" rel="noopener" target="_blank">テキスト (.txt または .csv) ファイルのインポートまたはエクスポート（Microsoft サポート）</a>：CSV はコンマ区切りのテキスト ファイル、.csv を開くと既定のデータの書式設定で各列を解釈、拡張子を .txt に変えるとウィザードが起動、［テキストまたは CSV から］と［データの変換］［読み込み］</li>
+      <li><a href="https://support.microsoft.com/ja-jp/excel/opening-csv-utf-8-files-correctly-in-excel" rel="noopener" target="_blank">Excel で CSV UTF-8 ファイルを正しく開くには（Microsoft サポート）</a>：BOM 付きの UTF-8 の CSV は通常どおり開ける、それ以外は Power Query か［テキストからデータを取得］で開く</li>
+      <li><a href="https://learn.microsoft.com/ja-jp/power-query/connectors/text-csv" rel="noopener" target="_blank">テキスト/CSV（Microsoft Learn・Power Query）</a>：［ファイルの配信元］で文字セットを選ぶ、UTF-8 は BOM で始まる場合だけ推論される、データ型検出の処理方法と、すべての列を「テキスト」にすること</li>
+      <li><a href="https://support.microsoft.com/ja-jp/excel/text-import-wizard" rel="noopener" target="_blank">テキスト インポート ウィザード（Microsoft サポート）</a>：手順 1/3 の［ファイルの配信元］、手順 3/3 の［列のデータ形式］の［テキスト］、従来の機能としての有効にし方</li>
+      <li><a href="https://support.microsoft.com/ja-jp/excel/keeping-leading-zeros-and-large-numbers" rel="noopener" target="_blank">先頭のゼロおよび大きい数値の保持（Microsoft サポート）</a>：Excel が先頭のゼロを削除し大きな数値を指数表記にすること、Power Query で列をテキストにする手順、書式設定より前に削除された先頭のゼロは戻らないこと、15 桁の有効桁数</li>
+      <li><a href="https://support.microsoft.com/ja-jp/excel/set-automatic-data-conversions" rel="noopener" target="_blank">自動データ変換を設定する（Microsoft サポート）</a>：適用先（Microsoft 365・2024 ほか）、［ファイル］→［オプション］→［データ］→［自動データ変換］、先頭のゼロと15桁の変換をオフにする、Power Query には直接影響しない</li>
     </ul>
     <h2 class="h3">関連する記事・ページ</h2>
     <ul class="col-rel">
