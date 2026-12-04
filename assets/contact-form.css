@@ -17,7 +17,21 @@
 .cform__agree { display: flex !important; align-items: center; gap: 10px; font-weight: 600; }
 .cform button[type=submit] { justify-self: start; min-width: 200px; justify-content: center; }
 .cform button[disabled] { opacity: .6; cursor: wait; }
+/* 2026-12-04：hidden の部品（確認の画面・「修正する」・待ちの案内）を確実に隠す（.btn・.fine の display より強く） */
+.cform [hidden] { display: none !important; }
+/* 入力内容の確認の画面。確認中は入力欄を隠し、一覧・Turnstile・ボタンだけを出す（隠した欄も送信には含まれる） */
+.cform.is-review > :not(.cform__review):not(.cf-turnstile):not(.cform__tsnote):not(.cform__wait):not(.cform__fix):not(button[type=submit]) { display: none !important; }
+.cform__review { padding: 18px 18px 8px; border: 1px solid #b39a7d; border-radius: 2px; background: #fff; }
+.cform__review:focus { outline: 2px solid #76513b; outline-offset: 2px; }
+.cform__review-h { font-size: 16px; font-weight: 700; color: var(--text); margin: 0; }
+.cform__review .fine { margin-top: 6px; }
+.cform__review dl { margin: 12px 0 0; }
+.cform__review dt { font-size: 13px; font-weight: 600; color: var(--text-2); margin-top: 12px; }
+.cform__review dd { margin: 4px 0 0; padding-bottom: 10px; border-bottom: 1px solid var(--line); color: var(--text); overflow-wrap: anywhere; }
+.cform__review dd:last-child { border-bottom: 0; }
+.cform__review-body { white-space: pre-wrap; line-height: 1.8; }
+.cform__fix { justify-self: start; min-width: 200px; justify-content: center; }
 @media (max-width: 640px) {
   .cform fieldset label { display: flex; margin-right: 0; }
-  .cform button[type=submit] { justify-self: stretch; }
+  .cform button[type=submit], .cform__fix { justify-self: stretch; }
 }

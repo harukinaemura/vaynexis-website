@@ -1,8 +1,9 @@
 // お問い合わせフォーム（/contact#form）の送信を受け取り、1通のメールにして会社の Gmail へ送る。
 //
 // 保存はしない。残るのは Gmail に届いたメールだけ（プライバシーポリシー 7.）。
-// お客様への自動返信は送らない（任意の相手への送信は Cloudflare の有料プランが要るため）。代わりに送信後の頁で次の流れを示す。
 // 送り先は wrangler.jsonc の send_email（destination_address）で、メールルーティングの「確認済みの宛先」に限られる。
+// お客様への受付の控え（自動返信）は、2026-12-04 から Resend の API で info@vaynexis.jp から送る（下の sendAck）。
+// Cloudflare の send_email は確認済みの宛先にしか送れないため、別の手段にしている。
 // ログには失敗の種類だけを書き、入力の中身は書かない。
 
 export const TO = "vaynexis177@gmail.com";
@@ -30,6 +31,12 @@ const MAX_BYTES = 20000;
 // Turnstile（Cloudflare の、人か機械かの確認）。鍵 TURNSTILE_SECRET が Worker に登録されていなければ確かめない
 // ＝鍵の登録前に公開しても今までどおり動く。送るのは確認の札（トークン）と鍵だけで、入力の中身と IP は送らない。
 const VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
+// 2026-12-04：お客様への受付の控え。鍵 RESEND_API_KEY（Worker の Secret・送信だけの権限・vaynexis.jp に限る）が
+// 登録されていなければ送らない＝鍵の登録前に公開しても今までどおり動く（Turnstile と同じ考え方）。
+const RESEND_URL = "https://api.resend.com/emails";
+export const ACK_FROM = "合同会社Vaynexis <info@vaynexis.jp>";
+export const ACK_REPLY_TO = "info@vaynexis.jp";
+export const ACK_SUBJECT = "【Vaynexis】お問い合わせを受け付けました";
 
 // 入力を確かめる。{ drop } は機械の送信（黙って「受け付けました」を返す）、{ ok: false } は入力の誤り
 // notes は「機械かもしれない」印の理由。1つでもあれば件名に【確認】を付けて届ける（捨てない）
@@ -76,14 +83,24 @@ export async function verifyTurnstile(token, secret, fetchFn = fetch) {
   }
 }
 
+// 受付番号（2026-12-04）：日本時間の日付＋紛れにくい英数字4字。例 20261204-K7Q3。
+// 当社への通知・お客様への控え・送信後の頁に同じ番号を出し、問い合わせのときに突き合わせる（どこにも保存しない）
+const NO_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+export const NO_RE = /^\d{8}-[A-HJ-NP-Z2-9]{4}$/;
+export function receiptNo(at, rand = (n) => crypto.getRandomValues(new Uint8Array(n))) {
+  const d = at.toLocaleDateString("en-CA", { timeZone: "Asia/Tokyo" }).replace(/-/g, "");
+  return `${d}-${[...rand(4)].map((x) => NO_CHARS[x % 32]).join("")}`;
+}
+
 // 件名と本文。Gmail で「返信」を押すとお客様に届くよう、返信先は呼び出し側で入れる
-export function compose(data, notes, at) {
+export function compose(data, notes, at, no = "") {
   const flag = notes.length ? "【確認】" : "";
   const subject = `【サイトのお問い合わせ】${data.kind}／${data.company.slice(0, 40)}${flag}`;
   const row = (k) => `${FIELDS[k][0]}：${data[k] || "（未記入）"}`;
   const text = [
     "vaynexis.jp のお問い合わせフォームから届きました。",
     `受付：${at.toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" })}`,
+    ...(no ? [`受付番号：${no}（お客様の送信後の頁と受付の控えのメールに出す番号）`] : []),
     ...notes.map((n) => `※${n}中身を見て判断してください。`),
     "",
     row("kind"), row("company"), row("name"), row("email"), row("tel"), row("style"), row("when"), row("source"),
@@ -129,6 +146,67 @@ export function mime({ subject, text, replyTo, replyName, messageId, date }) {
   ].join("\r\n");
 }
 
+// 受付の控えを送るか。鍵があり、Turnstile が "ok"（鍵が未登録の skip・障害の error は送らない）、
+// 【確認】の印（notes）が1つもないときだけ。当社への通知が送れたかは呼び出し側で見る
+export function shouldAck(ts, notes, key) {
+  return Boolean(key) && ts === "ok" && notes.length === 0;
+}
+
+// 控えの件名と本文。決まった文だけ＝お客様が書いた本文・会社名・お名前は写さない
+// （他人のアドレスを入れて好きな文を送らせる使われ方を防ぐ）。ご用件はフォームの決まった一覧の値だけ。
+// 入力の中身は、送信の前にフォームの「入力内容の確認」の画面でお客様が確かめる（2026-12-04 本人の選択）
+export function composeAck(kind, at, no) {
+  const when = at.toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", year: "numeric", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+  const text = [
+    "お問い合わせいただいた方へ",
+    "",
+    "合同会社Vaynexis です。",
+    "ウェブサイトのお問い合わせフォームからの送信を受け付けました。",
+    "このメールは、受付の控えとして自動でお送りしています。",
+    "",
+    ...(NO_RE.test(no || "") ? [`受付番号：${no}`] : []),
+    `ご用件：${KINDS.includes(kind) ? kind : "お問い合わせ"}`,
+    `受付の日時：${when}（日本時間）`,
+    "",
+    "ご入力いただいた内容は、お客様の情報を守るため、このメールには記載していません。",
+    "内容の訂正や追加があるときは、受付番号を添えて、このメールにご返信ください。",
+    "",
+    "原則3〜4営業日以内に、ご入力のメールアドレスへお返事します（対応は平日 10:00〜18:00）。",
+    "お返事が届かない場合は、迷惑メールのフォルダをご確認いただくか、",
+    "このメールへの返信、またはお電話（090-1079-0692）でお知らせください。",
+    "",
+    "お心当たりのない場合は、どなたかが誤ってこのメールアドレスを入力した可能性があります。",
+    "お手数ですが、このメールは破棄してください。",
+    "",
+    "――――――――――――――――――",
+    "合同会社Vaynexis（ヴェイネクシス）",
+    "お問い合わせ窓口",
+    "TEL：090-1079-0692（平日 10:00–18:00）",
+    "Mail：info@vaynexis.jp",
+    "Web：https://vaynexis.jp",
+    "――――――――――――――――――",
+  ].join("\n");
+  return { subject: ACK_SUBJECT, text };
+}
+
+// Resend の API で控えを1通送る。失敗してもお客様の画面と当社への通知は変えない（ログに種類だけ）。true＝送れた
+export async function sendAck(to, kind, at, no, key, fetchFn = fetch) {
+  const { subject, text } = composeAck(kind, at, no);
+  try {
+    const res = await fetchFn(RESEND_URL, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json", "Idempotency-Key": crypto.randomUUID() },
+      body: JSON.stringify({ from: ACK_FROM, to: [to], reply_to: ACK_REPLY_TO, subject, text, headers: { "Auto-Submitted": "auto-replied" } }),
+      signal: AbortSignal.timeout(10000),
+    });
+    if (res.ok) return true;
+    console.error("お問い合わせ：受付の控えを送れない", res.status);
+  } catch (e) {
+    console.error("お問い合わせ：受付の控えを送れない", e && e.name);
+  }
+  return false;
+}
+
 export async function handleContact(request, env, EmailMessage) {
   const back = (path) => Response.redirect(new URL(path, request.url).toString(), 303);
   if (request.method !== "POST") return new Response("Method Not Allowed", { status: 405, headers: { Allow: "POST" } });
@@ -155,7 +233,8 @@ export async function handleContact(request, env, EmailMessage) {
   if (ts === "error") r.notes.push("Cloudflare の確認（Turnstile）ができなかった送信です（Cloudflare 側の障害か鍵の誤りの可能性）。");
 
   const at = new Date();
-  const { subject, text } = compose(r.data, r.notes, at);
+  const no = receiptNo(at);
+  const { subject, text } = compose(r.data, r.notes, at, no);
   try {
     await env.EMAIL.send({ to: TO, from: FROM, replyTo: { email: r.data.email, name: r.data.name }, subject, text });
   } catch (e) {
@@ -168,5 +247,7 @@ export async function handleContact(request, env, EmailMessage) {
       return back("/contact-error");
     }
   }
-  return back("/contact-sent");
+  // 当社への通知が送れたあとで、受付の控えを1通だけ（送れなくても送信後の頁は同じ）
+  if (shouldAck(ts, r.notes, env.RESEND_API_KEY)) await sendAck(r.data.email, r.data.kind, at, no, env.RESEND_API_KEY);
+  return back(`/contact-sent#no=${no}`); // 番号は # の後ろ＝サーバーのログやアクセス解析に送られない
 }
