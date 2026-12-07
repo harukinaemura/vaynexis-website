@@ -4,8 +4,32 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-12-04T00:00:00+09:00</updated>
+  <updated>2026-12-07T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>交通費申請書の書き方と記入例｜区間・往復・3万円未満の運賃</title>
+    <link href="https://vaynexis.jp/column/transport-expense-claim-form-fields-fare-under-30000"/>
+    <id>https://vaynexis.jp/column/transport-expense-claim-form-fields-fare-under-30000</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-07T00:00:00+09:00</updated>
+    <summary>交通費申請書の書き方を、電車・バスを使った記入例で説明します。利用日、交通機関、乗降区間、片道・往復、税込運賃、用務の書き方を紹介。公共交通機関特例の3万円未満を判定する単位と、申請書から帳簿に写す項目も、国税庁の案内で確認します。</summary>
+  </entry>
+  <entry>
+    <title>Googleフォームのプルダウンの作り方｜選択肢・必須・回答分岐</title>
+    <link href="https://vaynexis.jp/column/google-forms-dropdown-choices"/>
+    <id>https://vaynexis.jp/column/google-forms-dropdown-choices</id>
+    <published>2026-11-17T00:00:00+09:00</published>
+    <updated>2026-12-07T00:00:00+09:00</updated>
+    <summary>Googleフォームでプルダウンを作り、選択肢から1つだけ答えてもらう方法です。質問形式の変更、選択肢の入力、必須設定とプレビューの手順を説明します。ラジオボタン・チェックボックスとの使い分けや、選んだ回答に応じて次のセクションを分ける設定も案内します。</summary>
+  </entry>
+  <entry>
+    <title>労働保険料等納付証明書はどこでもらえる？未納なし証明の申請先・日数・手数料</title>
+    <link href="https://vaynexis.jp/column/labor-insurance-payment-certificate-purpose-scope"/>
+    <id>https://vaynexis.jp/column/labor-insurance-payment-certificate-purpose-scope</id>
+    <published>2026-11-08T00:00:00+09:00</published>
+    <updated>2026-12-07T00:00:00+09:00</updated>
+    <summary>労働保険料等納付証明書（未納なし証明）の申請先を案内します。滋賀では労働保険徴収室または管轄の労働基準監督署へ。労働保険事務組合に委託している事業場は、組合発行の納付証明書を添えて徴収室に提出します。交付日数・手数料、特定技能用の様式も確かめます。</summary>
+  </entry>
   <entry>
     <title>Gmail（Gメール）の重要マーク（黄色い印）を外す・表示しない方法とスターとの違い</title>
     <link href="https://vaynexis.jp/column/gmail-hide-importance-markers"/>
@@ -381,29 +405,5 @@
     <published>2026-11-19T00:00:00+09:00</published>
     <updated>2026-11-19T00:00:00+09:00</updated>
     <summary>社用車の電子車検証と一緒に受け取った「自動車検査証記録事項」が見当たらない。保険の更新や車両の管理台帳で使用者の住所や有効期間を確かめたいときは、国土交通省の「車検証閲覧アプリ」から同じ内容をPDFで出力できます。出力に要る物、パソコンとスマートフォンの条件、記録事項と車検証の違い、なくしたときの入手方法を、国土交通省の電子車検証特設サイトの案内と「よくあるご質問」で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>扶養手当不支給証明書の書き方と記入例｜申請者・対象者・事業所証明欄</title>
-    <link href="https://vaynexis.jp/column/dependent-allowance-non-payment-certificate-fields"/>
-    <id>https://vaynexis.jp/column/dependent-allowance-non-payment-certificate-fields</id>
-    <published>2026-11-13T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>扶養手当不支給証明書の書き方を記入例で確かめます。公立学校共済組合新潟支部の記載例（共済様式2-7号）と沖縄県の任意様式の見本で、申請者欄（組合員以外の扶養義務者）と対象者欄の書き方、事業所証明欄の文と日付・所在地・代表者名、類する手当を含む証明の範囲、雛形を作るときの注意、頼まれた会社が確かめることをまとめます。</summary>
-  </entry>
-  <entry>
-    <title>業務状況調書とは？マンション管理業者が備え置く様式第27号の書き方と閲覧</title>
-    <link href="https://vaynexis.jp/column/condominium-manager-business-status-report-inspection"/>
-    <id>https://vaynexis.jp/column/condominium-manager-business-status-report-inspection</id>
-    <published>2026-11-11T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>業務状況調書とは、マンション管理業者が事業年度ごとに作り、貸借対照表・損益計算書と一緒に事務所ごとに備え置いて関係者に閲覧させる書類（施行規則の別記様式第二十七号）です。受託契約件数・金額・組合数・棟数・戸数の書き方を地方整備局の記載例で示し、作成期限と備置き期間、令和8年4月の様式変更、閲覧の相手を確かめます。</summary>
-  </entry>
-  <entry>
-    <title>測量業の財務に関する報告書｜事業年度終了後3か月以内に出す書類と添付・そろえ方</title>
-    <link href="https://vaynexis.jp/column/surveying-business-financial-report-attachments"/>
-    <id>https://vaynexis.jp/column/surveying-business-financial-report-attachments</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>測量業の「財務に関する報告書」は、測量法第55条の8により、登録を受けている測量業者が毎事業年度終了の日から3か月以内に、営業経歴書・納税証明書などと一緒に出す書類です。法人は会社の貸借対照表・損益計算書のコピーで足りる点、人数の書面の要否、営業経歴書の対象業務、提出先を国土交通省の案内で確かめます。</summary>
   </entry>
 </feed>
