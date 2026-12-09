@@ -4,8 +4,32 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-12-07T00:00:00+09:00</updated>
+  <updated>2026-12-09T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>給与支払報告書の書き方｜総括表の各欄・提出先・退職者の扱い（令和8年分）</title>
+    <link href="https://vaynexis.jp/column/salary-payment-report-destination-summary-sheet"/>
+    <id>https://vaynexis.jp/column/salary-payment-report-destination-summary-sheet</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-09T00:00:00+09:00</updated>
+    <summary>給与支払報告書の書き方を、国税庁の令和8年分の手引と総務省の総括表の記載要領で確かめます。個人別明細書の「○」の欄・個人番号・摘要欄、総括表の人数の数え方、従業員の住所で決まる提出先、退職者の扱い、令和9年2月1日の期限、普通徴収の切替、千葉市の提出先の例もまとめます。</summary>
+  </entry>
+  <entry>
+    <title>表示方法届出書（酒類）とは？書き方・提出先と添える表示証・表示場所の略図</title>
+    <link href="https://vaynexis.jp/column/liquor-label-notice-samples-location-diagram"/>
+    <id>https://vaynexis.jp/column/liquor-label-notice-samples-location-diagram</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-09T00:00:00+09:00</updated>
+    <summary>表示方法届出書は酒類の容器に表示する品目の表示方法を届け出る書類です。出す人と提出時期、税務署・税関の提出先、様式の欄の書き方、添付する表示証等と表示場所の略図、届出を省略できる場合、輸入酒類の届出書類を、国税庁の記載要領・通達と法令で確かめます。</summary>
+  </entry>
+  <entry>
+    <title>障害者職業生活相談員選任報告書の様式・書き方と提出先、選任が必要な事業所と期限</title>
+    <link href="https://vaynexis.jp/column/disability-life-counselor-appointment-report"/>
+    <id>https://vaynexis.jp/column/disability-life-counselor-appointment-report</id>
+    <published>2026-11-12T00:00:00+09:00</published>
+    <updated>2026-12-09T00:00:00+09:00</updated>
+    <summary>障害者職業生活相談員選任報告書の様式と書き方を、厚生労働省の様式・リーフレットと障害者雇用促進法施行規則で確かめます。選任が必要な事業所（障害者5人以上）の数え方、相談員の資格、選任は3月以内・届出は遅滞なくという期限、提出先のハローワークと電子申請、相談員を変えたときの届出もまとめます。</summary>
+  </entry>
   <entry>
     <title>交通費申請書の書き方と記入例｜区間・往復・3万円未満の運賃</title>
     <link href="https://vaynexis.jp/column/transport-expense-claim-form-fields-fare-under-30000"/>
@@ -381,29 +405,5 @@
     <published>2026-11-04T00:00:00+09:00</published>
     <updated>2026-11-20T00:00:00+09:00</updated>
     <summary>Google Pixelでアプリの利用状況を見る方法です。アプリの利用時間は［Digital Wellbeing］、モバイルデータの通信量は［アプリのデータ使用量］で確認します。社用スマホで通信量が増えたとき、期間と単位をそろえて記録し、請求側の量と照合する流れも整理します。</summary>
-  </entry>
-  <entry>
-    <title>Excelの一時ビュー（シートビュー）とは？共有表で他の人の表示を変えずに絞り込む手順</title>
-    <link href="https://vaynexis.jp/column/excel-sheet-view-filter-without-affecting-others"/>
-    <id>https://vaynexis.jp/column/excel-sheet-view-filter-without-affecting-others</id>
-    <published>2026-11-04T00:00:00+09:00</published>
-    <updated>2026-11-20T00:00:00+09:00</updated>
-    <summary>Excelの［一時ビュー］は、［表示］→［シートビュー］→［新規］で作ったシートビューに自動で付く名前です。共有表で他の人の並べ替えやフィルターの影響を受けずに絞り込む作り方、名前の保存、元の表示への戻り方、使える保存場所の条件を Microsoft サポートで確かめます。</summary>
-  </entry>
-  <entry>
-    <title>ミルシートとは？チャージ番号の見方と、納入した鋼材との対応づけ</title>
-    <link href="https://vaynexis.jp/column/mill-sheet-charge-number-matching"/>
-    <id>https://vaynexis.jp/column/mill-sheet-charge-number-matching</id>
-    <published>2026-11-04T00:00:00+09:00</published>
-    <updated>2026-11-20T00:00:00+09:00</updated>
-    <summary>ミルシート（鋼材検査証明書）とは何か、チャージ番号という欄名と鉄鋼EDIセンターの標準の項目名（溶解番号など）の関係、現品の表示・納入記録・証明書をどう対応づけて原本まで戻れるようにするかを、標準の資料で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>自動車検査証記録事項をなくしたらPDFをどこで取得する？</title>
-    <link href="https://vaynexis.jp/column/vehicle-inspection-record-pdf-reissue"/>
-    <id>https://vaynexis.jp/column/vehicle-inspection-record-pdf-reissue</id>
-    <published>2026-11-19T00:00:00+09:00</published>
-    <updated>2026-11-19T00:00:00+09:00</updated>
-    <summary>社用車の電子車検証と一緒に受け取った「自動車検査証記録事項」が見当たらない。保険の更新や車両の管理台帳で使用者の住所や有効期間を確かめたいときは、国土交通省の「車検証閲覧アプリ」から同じ内容をPDFで出力できます。出力に要る物、パソコンとスマートフォンの条件、記録事項と車検証の違い、なくしたときの入手方法を、国土交通省の電子車検証特設サイトの案内と「よくあるご質問」で確かめます。</summary>
   </entry>
 </feed>
