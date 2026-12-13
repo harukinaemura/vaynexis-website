@@ -63,6 +63,14 @@
     <summary>料金受取人払承認請求書の書き方と記入例を、日本郵便の様式32（Word）・案内ページ・内国郵便約款で確かめます。請求者欄・枚数・差出有効期間・支払方法・概算額などの欄ごとの書き方、出す先の配達郵便局、承認番号を空けた印刷見本（ゲラ刷り可）、手数料、期限切れや住所変更のときの扱いもまとめます。</summary>
   </entry>
   <entry>
+    <title>滋賀県でAIを使った業務効率化を始める前に｜県とプラザが公開している事例と支援の調べ方</title>
+    <link href="https://vaynexis.jp/column/shiga-ai-business-efficiency-public-cases"/>
+    <id>https://vaynexis.jp/column/shiga-ai-business-efficiency-public-cases</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <summary>滋賀県の中小企業がAIやデジタルで事務を減らしたいとき、最初に読める公的な資料をまとめました。県の「中小企業等におけるデジタル化取組事例」5件の読み方、産業支援プラザのDX事例と補助金の役割、県のものづくりAIパイロット事業、県職員向けの生成AI利用ガイドラインから借りられる社内ルールの観点を、出典つきで整理します。</summary>
+  </entry>
+  <entry>
     <title>ハローワークの事業所番号がわからないときの調べ方・書いてある書類とアカウント作成コード</title>
     <link href="https://vaynexis.jp/column/hellowork-employer-mypage-office-number-unknown"/>
     <id>https://vaynexis.jp/column/hellowork-employer-mypage-office-number-unknown</id>
@@ -117,6 +125,14 @@
     <published>2026-11-16T00:00:00+09:00</published>
     <updated>2026-12-12T00:00:00+09:00</updated>
     <summary>共済契約締結証書とは何かを、中小機構の案内とよくあるご質問で確かめます。経営セーフティ共済（中小企業倒産防止共済）の証書（様式㊥111）が届く時期と条件、主な欄の見方、届かないときの照会先、紛失したときの再発行の申請と届くまでの日数、解約のときの扱いをまとめます。</summary>
+  </entry>
+  <entry>
+    <title>滋賀県でAIの相談ができる窓口。公的な支援機関と民間の相談先の使い分け</title>
+    <link href="https://vaynexis.jp/column/shiga-ai-consultation"/>
+    <id>https://vaynexis.jp/column/shiga-ai-consultation</id>
+    <published>2026-11-01T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <summary>滋賀県内でAIやデジタル化の相談ができる公的な窓口（滋賀県よろず支援拠点、滋賀県産業支援プラザの窓口相談、滋賀県DX官民協創サロン、商工会議所のエキスパートバンク）の費用と条件を公式ページで確かめてまとめ、民間の相談先との使い分けと、相談の前に用意するものを紹介します。</summary>
   </entry>
   <entry>
     <title>TeamsのNoise suppression（ノイズ抑制）とは？オンとオフの使い分け</title>
@@ -389,21 +405,5 @@
     <published>2026-11-10T00:00:00+09:00</published>
     <updated>2026-11-25T00:00:00+09:00</updated>
     <summary>産業医・衛生管理者の選任報告（選任届）の添付書類と報告事項です。産業医は医師免許の写しと産業医の資格を証する書面、衛生管理者は免許の写し又は資格を証する書面を添えます。選任は14日以内、報告は遅滞なく電子申請で。安全管理者・総括安全衛生管理者と共通の様式も確かめます。</summary>
-  </entry>
-  <entry>
-    <title>雇用保険被保険者転勤届の書き方と添付書類｜期限・受け取る書類・社会保険の手続き</title>
-    <link href="https://vaynexis.jp/column/employment-insurance-transfer-notice"/>
-    <id>https://vaynexis.jp/column/employment-insurance-transfer-notice</id>
-    <published>2026-11-04T00:00:00+09:00</published>
-    <updated>2026-11-25T00:00:00+09:00</updated>
-    <summary>雇用保険被保険者転勤届は、同じ事業主の別の事業所へ転勤した日の翌日から10日以内に、転勤後の事業所を管轄するハローワークへ出します。各欄の書き方、持参する資格喪失届、届出のあとに渡される書類、健康保険・厚生年金の資格喪失と一括適用を、厚生労働省と日本年金機構の資料で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>雇用保険の資格喪失確認通知書は誰に渡す？会社用・本人用・離職票の見分け方</title>
-    <link href="https://vaynexis.jp/column/employment-loss-confirmation-recipient"/>
-    <id>https://vaynexis.jp/column/employment-loss-confirmation-recipient</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-11-23T00:00:00+09:00</updated>
-    <summary>雇用保険被保険者資格喪失確認通知書の事業主通知用は会社で保管し、被保険者通知用は本人に渡します。離職票の交付有無とマイナポータルへの直接交付に分け、書類の配付先を早見表で確認できます。</summary>
   </entry>
 </feed>
