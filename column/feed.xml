@@ -4,8 +4,56 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-12-12T00:00:00+09:00</updated>
+  <updated>2026-12-13T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>居住者証明書の請求方法（法人）：税務署に出す書類・委任状・書き方</title>
+    <link href="https://vaynexis.jp/column/certificate-of-residence-tax-office-request"/>
+    <id>https://vaynexis.jp/column/certificate-of-residence-tax-office-request</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-13T00:00:00+09:00</updated>
+    <summary>居住者証明書を法人が請求するときは、所轄の税務署（管理運営部門）に居住者証明書2部と交付請求書を郵送か来署で出します。国税庁様式の選び方、居住者証明書交付請求書の書き方と架空の記入例、代理人の委任状、本人確認の書類、発行までの日数の案内、納税証明書との違いをまとめます。</summary>
+  </entry>
+  <entry>
+    <title>年末調整はいつからいつまで？会社の期限と、受け取った申告書の保存期間</title>
+    <link href="https://vaynexis.jp/column/year-end-adjustment-forms-retention-period"/>
+    <id>https://vaynexis.jp/column/year-end-adjustment-forms-retention-period</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-13T00:00:00+09:00</updated>
+    <summary>年末調整はいつからいつまでかを、国税庁の「令和8年分 年末調整のしかた」とタックスアンサーで確かめます。申告書の提出期限、本年最後の給与での精算、翌年1月の納付・源泉徴収票の交付・給与支払報告書の期限、やり直しができる期限、年末調整の後に確定申告が要る人、受け取った申告書の7年の保存期間もまとめます。</summary>
+  </entry>
+  <entry>
+    <title>e-Taxの電子証明書の登録方法は？法人・個人の手順とスマホでできる範囲</title>
+    <link href="https://vaynexis.jp/column/etax-corporate-certificate-smartphone-registration"/>
+    <id>https://vaynexis.jp/column/etax-corporate-certificate-smartphone-registration</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-13T00:00:00+09:00</updated>
+    <summary>e-Taxの電子証明書の登録方法を、法人と個人に分けて画面の名前つきで確かめます。登録は「マイページ」→「その他の登録情報」→「電子証明書の登録」から行います。法人がスマホで登録できるのは代表者個人のマイナンバーカード等だけです。期限切れのときと、QRコード付証明書等作成システムとの違いも見ます。</summary>
+  </entry>
+  <entry>
+    <title>e-Taxのメッセージボックスが開けない・見れないときは？鍵マークと追加認証</title>
+    <link href="https://vaynexis.jp/column/etax-notice-lock-icon-additional-auth"/>
+    <id>https://vaynexis.jp/column/etax-notice-lock-icon-additional-auth</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-13T00:00:00+09:00</updated>
+    <summary>e-Taxのメッセージボックス（お知らせ・受信通知）が開けない・見れないときに確かめる順を、症状・原因・対処の表と図で示します。鍵マークは個人が利用者識別番号とパスワードで入ったときに付き、マイナンバーカード等の追加認証で開けます。送信エラーの見方と、帳票が表示されないときの環境の確かめ方も載せます。</summary>
+  </entry>
+  <entry>
+    <title>事前確定届出給与に関する変更届出書の書き方と記載例（付表・期限）</title>
+    <link href="https://vaynexis.jp/column/officer-pay-change-notice"/>
+    <id>https://vaynexis.jp/column/officer-pay-change-notice</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-13T00:00:00+09:00</updated>
+    <summary>事前確定届出給与に関する変更届出書の書き方を、国税庁の記載要領に沿って本体の①〜⑥・届出期限の欄と、付表の変更後・変更前（届出額・支給額）の欄に分けて確かめます。架空の会社の記載例の図、臨時改定事由と業績悪化改定事由の期限、当初の届出との違い、e-Taxでの提出もまとめます。</summary>
+  </entry>
+  <entry>
+    <title>会社名・本店住所が変わったときのインボイス登録事項の変更手続き</title>
+    <link href="https://vaynexis.jp/column/invoice-registration-change"/>
+    <id>https://vaynexis.jp/column/invoice-registration-change</id>
+    <published>2026-11-03T00:00:00+09:00</published>
+    <updated>2026-12-13T00:00:00+09:00</updated>
+    <summary>会社の住所変更（本店移転）や社名変更のときの、インボイスの登録事項の変更手続きを国税庁の案内で確かめます。異動届出書で足りる場合、登載事項変更届出書の書き方（架空の記入例）、提出時期と郵送先、法務局・税務署・年金事務所・労働基準監督署・ハローワークへの届出の一覧もまとめます。</summary>
+  </entry>
   <entry>
     <title>料金受取人払承認請求書の書き方と記入例｜様式32の各欄・出す郵便局・印刷見本</title>
     <link href="https://vaynexis.jp/column/japanpost-business-reply-approval-print-sample"/>
@@ -357,53 +405,5 @@
     <published>2026-11-16T00:00:00+09:00</published>
     <updated>2026-11-23T00:00:00+09:00</updated>
     <summary>雇用保険被保険者資格喪失確認通知書の事業主通知用は会社で保管し、被保険者通知用は本人に渡します。離職票の交付有無とマイナポータルへの直接交付に分け、書類の配付先を早見表で確認できます。</summary>
-  </entry>
-  <entry>
-    <title>Excelのピボットグラフで月別推移を表示する方法｜年をまたぐ集計にも対応</title>
-    <link href="https://vaynexis.jp/column/excel-pivotchart-monthly-trend"/>
-    <id>https://vaynexis.jp/column/excel-pivotchart-monthly-trend</id>
-    <published>2026-11-04T00:00:00+09:00</published>
-    <updated>2026-11-23T00:00:00+09:00</updated>
-    <summary>Excelで既存のピボットテーブルから月別推移のグラフを作る手順を解説します。年をまたぐ日付のグループ化、折れ線グラフの表示、元データ更新後の確認を作例で紹介します。</summary>
-  </entry>
-  <entry>
-    <title>Wordでコメントと変更履歴を印刷しない方法｜履歴を残したまま紙に出さない設定</title>
-    <link href="https://vaynexis.jp/column/word-print-without-track-changes-markup"/>
-    <id>https://vaynexis.jp/column/word-print-without-track-changes-markup</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-20T00:00:00+09:00</updated>
-    <summary>Wordでコメントや変更履歴を印刷しない方法は2つあります。印刷設定で［変更履歴とコメントの印刷］をオフにする方法と、表示を［変更履歴/コメントなし］にして印刷する方法です。文書に残る扱い、消したいときの［承諾］［元に戻す］、印刷前の確認を Microsoft サポートで確かめます。</summary>
-  </entry>
-  <entry>
-    <title>Windows 11でPDFのデフォルトアプリ（既定のビューアー）を変更する手順</title>
-    <link href="https://vaynexis.jp/column/windows-11-default-app-for-pdf"/>
-    <id>https://vaynexis.jp/column/windows-11-default-app-for-pdf</id>
-    <published>2026-11-10T00:00:00+09:00</published>
-    <updated>2026-11-20T00:00:00+09:00</updated>
-    <summary>Windows 11でPDFを開くデフォルトのアプリ（ビューアー）を変更する手順です。［設定］の［既定のアプリ］で.pdfを選ぶ方法、アプリ側から確かめる方法、ブラウザーの既定を変えるときのボタン、会社管理の端末で変えられないときの伝え方を Microsoft の資料で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>毒物劇物の譲受書とは？記載事項・押印または署名・保存5年を条文で確かめる</title>
-    <link href="https://vaynexis.jp/column/poisonous-deleterious-substances-transfer-records"/>
-    <id>https://vaynexis.jp/column/poisonous-deleterious-substances-transfer-records</id>
-    <published>2026-11-09T00:00:00+09:00</published>
-    <updated>2026-11-20T00:00:00+09:00</updated>
-    <summary>毒物劇物の譲受書とは何か、記載する事項（名称・数量・年月日・譲受人の氏名・職業・住所）、押印または署名（令和7年10月29日施行）、電子で受ける条件、販売・授与の日から5年の保存を、法令と香川県の参考様式で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>雇用保険適用事業所情報提供請求書の書き方｜加入者一覧を大阪労働局の様式で請求</title>
-    <link href="https://vaynexis.jp/column/osaka-employment-insurance-current-roster-request"/>
-    <id>https://vaynexis.jp/column/osaka-employment-insurance-current-roster-request</id>
-    <published>2026-11-09T00:00:00+09:00</published>
-    <updated>2026-11-20T00:00:00+09:00</updated>
-    <summary>雇用保険適用事業所情報提供請求書の書き方です。大阪労働局の様式で、請求者と事業所の欄、依頼する情報（適用事業所台帳ヘッダー１〜３）、照会方法と出力方法、閲覧か写しの交付、委任欄、提出する人ごとの身分確認書類と郵送の同封物を確かめます。</summary>
-  </entry>
-  <entry>
-    <title>オンライン登記申請の受付番号はどこで見る？処理状況と審査状況の確認</title>
-    <link href="https://vaynexis.jp/column/online-registration-status-check"/>
-    <id>https://vaynexis.jp/column/online-registration-status-check</id>
-    <published>2026-11-06T00:00:00+09:00</published>
-    <updated>2026-11-20T00:00:00+09:00</updated>
-    <summary>オンラインで登記を申請したあとの受付番号の確認方法です。かんたん登記・供託申請の［受付情報］アイコン、申請番号・処理状況確認番号との違い、受付時間外の扱い、処理状況の表示が消える92日の目安、到達・受付・審査・補正の見分け方を法務省の案内で確かめます。</summary>
   </entry>
 </feed>
