@@ -7,12 +7,52 @@
   <updated>2026-12-14T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
   <entry>
+    <title>Outlookでメールを添付ファイルとして転送するには？メールにメールを添付する方法</title>
+    <link href="https://vaynexis.jp/column/outlook-classic-forward-email-as-attachment"/>
+    <id>https://vaynexis.jp/column/outlook-classic-forward-email-as-attachment</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>Outlook でメールを添付ファイルとして転送する方法を Microsoft のヘルプで確かめます。クラシック Outlook の［添付ファイルとして転送］と Ctrl+Alt+F、何通ものメールをまとめる方法、新しい Outlook と Web 版でメールにメールを添付する方法、自動で転送するルールをまとめます。</summary>
+  </entry>
+  <entry>
+    <title>Gmailのプロモーションのタブを消す（非表示）には？パソコンとiPhoneの手順</title>
+    <link href="https://vaynexis.jp/column/gmail-category-tabs-hide-promotions"/>
+    <id>https://vaynexis.jp/column/gmail-category-tabs-hide-promotions</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>Gmail のプロモーションのタブを消す（非表示にする）手順を Gmail ヘルプで確かめます。パソコンの［受信トレイの種類］の［カスタマイズ］と、iPhone の Gmail アプリの［受信トレイのカテゴリ］での外し方、「ショッピング」という表示の有無、消したあとのメールの行き先、広告メールの登録解除をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>Teamsで送信を取り消すには？送ったメッセージの削除・編集と誤字の直し方</title>
+    <link href="https://vaynexis.jp/column/teams-edit-sent-chat-message-typo"/>
+    <id>https://vaynexis.jp/column/teams-edit-sent-chat-message-typo</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>Teams で送信したメッセージを取り消したいときは［削除］、誤字を直したいときは［編集］を使います。デスクトップとスマホの場所、削除の［元に戻す］、送る前に取り消せる送信予約、管理者の設定で編集・削除できない場合を Microsoft のヘルプで確かめます。</summary>
+  </entry>
+  <entry>
     <title>マイナポータルで資格情報をPDFで保存するには？保存できないときの確認点</title>
     <link href="https://vaynexis.jp/column/mynaportal-health-insurance-info-pdf"/>
     <id>https://vaynexis.jp/column/mynaportal-health-insurance-info-pdf</id>
     <published>2026-11-18T00:00:00+09:00</published>
     <updated>2026-12-14T00:00:00+09:00</updated>
     <summary>マイナポータルで資格情報（医療保険の資格情報）をPDFで保存する手順と、PDFが保存できない・資格情報が表示されないときの確認点を、マイナポータルのよくある質問と厚生労働省・デジタル庁の今の案内で確かめます。保存したPDFの場所と印刷、使える場面、資格情報のお知らせ・資格確認書との違いもまとめます。</summary>
+  </entry>
+  <entry>
+    <title>Edgeのお気に入りバーが消えたときの戻し方は？Ctrl+Shift+Bと表示の設定</title>
+    <link href="https://vaynexis.jp/column/edge-favorites-bar-show"/>
+    <id>https://vaynexis.jp/column/edge-favorites-bar-show</id>
+    <published>2026-11-17T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>Edge のお気に入りバーが消えた・表示されないときは、Ctrl+Shift+B を押すか、［設定］→［外観］→［ツール バー］の［お気に入り］で［常に］を選びます。3つの表示の選び方、全画面表示、お気に入りの一覧での確かめ方、Chrome のブックマーク バーを公式ヘルプで確かめます。</summary>
+  </entry>
+  <entry>
+    <title>Googleドキュメントの余白を変更するには？ページ設定で狭める手順と注意点</title>
+    <link href="https://vaynexis.jp/column/google-docs-page-margins-narrow"/>
+    <id>https://vaynexis.jp/column/google-docs-page-margins-narrow</id>
+    <published>2026-11-17T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>Googleドキュメントの余白を変更する手順を、Google の公式ヘルプで確かめます。［ファイル］→［ページ設定］で［ページ分けあり］を選んで余白を変える方法、上部の三角形をドラッグして余白を動かす方法、ページ分けなし形式のとき、段落の間の空白を詰める設定、スマホのアプリをまとめます。</summary>
   </entry>
   <entry>
     <title>Chromeの「ダウンロード前に各ファイルの保存場所を確認する」はどこ？保存先の変更も</title>
@@ -23,12 +63,52 @@
     <summary>Chromeの「ダウンロード前に各ファイルの保存場所を確認する」は、その他アイコン→［設定］→［ダウンロード］にあります。毎回の確認をやめる方法、ダウンロード先を［変更］で変える手順、ダウンロードしたファイルの場所（一覧・Ctrl+J・Downloads フォルダ）をGoogle Chrome ヘルプで確かめます。</summary>
   </entry>
   <entry>
+    <title>Outlookの添付ファイルプレビューを無効にする手順と確認点</title>
+    <link href="https://vaynexis.jp/column/outlook-disable-attachment-preview"/>
+    <id>https://vaynexis.jp/column/outlook-disable-attachment-preview</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>Outlook の添付ファイル プレビューを無効にする手順を Microsoft のヘルプで確かめます。従来の Outlook のトラスト センターの［添付ファイルの処理］、種類ごとのプレビューアーの止め方、新しい Outlook と Web 版での扱い、逆に PDF がプレビューできないときに見る所をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>PowerPoint（パワポ）で画像の縦横比を固定するには？比率を変えずに大きさを変える</title>
+    <link href="https://vaynexis.jp/column/powerpoint-picture-lock-aspect-ratio"/>
+    <id>https://vaynexis.jp/column/powerpoint-picture-lock-aspect-ratio</id>
+    <published>2026-11-15T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>PowerPoint（パワポ）で画像の縦横比を固定し、比率を変えずに大きさを変える方法を Microsoft サポートで確かめます。Shift キーを押しながら角のハンドルをドラッグする操作、［縦横比を固定する］と倍率の入力、元のサイズに戻す［リセット］、縦横比でのトリミング、Mac と Web の違いをまとめます。</summary>
+  </entry>
+  <entry>
+    <title>スプレッドシートの予測変換（入力候補）を無効にするには？予測入力とスマートフィル</title>
+    <link href="https://vaynexis.jp/column/google-sheets-disable-smart-fill"/>
+    <id>https://vaynexis.jp/column/google-sheets-disable-smart-fill</id>
+    <published>2026-11-15T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>Google スプレッドシートの予測変換（入力候補・予測入力）を無効にする方法を、Google の公式ヘルプで確かめます。［予測入力を有効にする］をオフにしてスマートフィルと自動入力の候補を止める手順、数式の候補の切り替え、スマホのアプリの扱い、パソコンの日本語入力（IME）の予測入力との違いをまとめます。</summary>
+  </entry>
+  <entry>
     <title>中途入社・転職した社員の住民税を特別徴収に切り替える手続き｜異動届・切替届と開始月</title>
     <link href="https://vaynexis.jp/column/resident-tax-switch-start-month"/>
     <id>https://vaynexis.jp/column/resident-tax-switch-start-month</id>
     <published>2026-11-13T00:00:00+09:00</published>
     <updated>2026-12-14T00:00:00+09:00</updated>
     <summary>中途入社・転職した社員の住民税を特別徴収（給与天引き）に切り替える手続きを、横浜市・大阪市・名古屋市・和歌山市の案内で確かめます。前の勤務先から引き継ぐ給与所得者異動届出書と普通徴収の人の切替届の使い分け、異動届の新しい勤務先の欄、切り替えられる納期、開始月、添付書類、eLTAX での提出をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>GoogleカレンダーにURLで追加するには？スマホで表示する手順と確認点</title>
+    <link href="https://vaynexis.jp/column/google-calendar-subscribe-public-calendar-url"/>
+    <id>https://vaynexis.jp/column/google-calendar-subscribe-public-calendar-url</id>
+    <published>2026-11-11T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>Google カレンダーに URL でカレンダーを追加する手順を、Google カレンダー ヘルプで確かめます。［他のカレンダー］の［URL で追加］の場所、スマホのアプリでは追加できないためパソコンで追加してアプリで表示を確かめる手順、iPhone のカレンダーアプリでの照会、予定が見えないときの確認点をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>PowerPointで「すべてのスライドに適用」するには？文字・背景・ロゴをそろえる手順</title>
+    <link href="https://vaynexis.jp/column/powerpoint-slide-master-logo-font-consistency"/>
+    <id>https://vaynexis.jp/column/powerpoint-slide-master-logo-font-consistency</id>
+    <published>2026-11-08T00:00:00+09:00</published>
+    <updated>2026-12-14T00:00:00+09:00</updated>
+    <summary>PowerPoint で「すべてのスライドに適用」する場所を Microsoft サポートで確かめます。テーマの［すべてのスライドに適用］、背景とスライド番号・フッターの［すべてに適用］、文字の字体とロゴをそろえるスライド マスター、反映されないスライドの直し方とよくある質問をまとめます。</summary>
   </entry>
   <entry>
     <title>居住者証明書の請求方法（法人）：税務署に出す書類・委任状・書き方</title>
@@ -325,85 +405,5 @@
     <published>2026-11-12T00:00:00+09:00</published>
     <updated>2026-12-09T00:00:00+09:00</updated>
     <summary>障害者職業生活相談員選任報告書の様式と書き方を、厚生労働省の様式・リーフレットと障害者雇用促進法施行規則で確かめます。選任が必要な事業所（障害者5人以上）の数え方、相談員の資格、選任は3月以内・届出は遅滞なくという期限、提出先のハローワークと電子申請、相談員を変えたときの届出もまとめます。</summary>
-  </entry>
-  <entry>
-    <title>交通費申請書の書き方と記入例｜区間・往復・3万円未満の運賃</title>
-    <link href="https://vaynexis.jp/column/transport-expense-claim-form-fields-fare-under-30000"/>
-    <id>https://vaynexis.jp/column/transport-expense-claim-form-fields-fare-under-30000</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-07T00:00:00+09:00</updated>
-    <summary>交通費申請書の書き方を、電車・バスを使った記入例で説明します。利用日、交通機関、乗降区間、片道・往復、税込運賃、用務の書き方を紹介。公共交通機関特例の3万円未満を判定する単位と、申請書から帳簿に写す項目も、国税庁の案内で確認します。</summary>
-  </entry>
-  <entry>
-    <title>Googleフォームのプルダウンの作り方｜選択肢・必須・回答分岐</title>
-    <link href="https://vaynexis.jp/column/google-forms-dropdown-choices"/>
-    <id>https://vaynexis.jp/column/google-forms-dropdown-choices</id>
-    <published>2026-11-17T00:00:00+09:00</published>
-    <updated>2026-12-07T00:00:00+09:00</updated>
-    <summary>Googleフォームでプルダウンを作り、選択肢から1つだけ答えてもらう方法です。質問形式の変更、選択肢の入力、必須設定とプレビューの手順を説明します。ラジオボタン・チェックボックスとの使い分けや、選んだ回答に応じて次のセクションを分ける設定も案内します。</summary>
-  </entry>
-  <entry>
-    <title>労働保険料等納付証明書はどこでもらえる？未納なし証明の申請先・日数・手数料</title>
-    <link href="https://vaynexis.jp/column/labor-insurance-payment-certificate-purpose-scope"/>
-    <id>https://vaynexis.jp/column/labor-insurance-payment-certificate-purpose-scope</id>
-    <published>2026-11-08T00:00:00+09:00</published>
-    <updated>2026-12-07T00:00:00+09:00</updated>
-    <summary>労働保険料等納付証明書（未納なし証明）の申請先を案内します。滋賀では労働保険徴収室または管轄の労働基準監督署へ。労働保険事務組合に委託している事業場は、組合発行の納付証明書を添えて徴収室に提出します。交付日数・手数料、特定技能用の様式も確かめます。</summary>
-  </entry>
-  <entry>
-    <title>Gmail（Gメール）の重要マーク（黄色い印）を外す・表示しない方法とスターとの違い</title>
-    <link href="https://vaynexis.jp/column/gmail-hide-importance-markers"/>
-    <id>https://vaynexis.jp/column/gmail-hide-importance-markers</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-04T00:00:00+09:00</updated>
-    <summary>Gmail（Gメール）の重要マーク（黄色い印）を外す・表示しない方法を Gmail ヘルプで確かめます。1通ずつクリックで外して学習させる方法、［マークを表示しない］の設定、操作の履歴を使わない設定、スター（星）との違い、スマホのアプリで変えられない点をまとめます。</summary>
-  </entry>
-  <entry>
-    <title>マイナポータルに雇用保険が反映されない・被保険者番号が表示されないときの確認方法</title>
-    <link href="https://vaynexis.jp/column/mynaportal-employment-insurance-number-missing"/>
-    <id>https://vaynexis.jp/column/mynaportal-employment-insurance-number-missing</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-04T00:00:00+09:00</updated>
-    <summary>マイナポータルに雇用保険が反映されない、被保険者番号が見られないときの原因と確認方法を、マイナポータルのよくある質問と厚生労働省・ハローワークの資料で確かめます。前職の事業所名が出る場合、被保険者証や照会の回答書で番号を調べる方法、転職で番号が変わるかもまとめます。</summary>
-  </entry>
-  <entry>
-    <title>Googleフォームの回答をCSVでダウンロードする方法｜Excelの文字化け・先頭のゼロ</title>
-    <link href="https://vaynexis.jp/column/google-forms-download-responses-csv"/>
-    <id>https://vaynexis.jp/column/google-forms-download-responses-csv</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-04T00:00:00+09:00</updated>
-    <summary>Googleフォームの回答をCSVでダウンロードする方法を公式ヘルプで確かめます。［回答］タブのその他アイコン（︙）から［回答をダウンロード（.csv）］を選ぶ手順、Excelで開くと文字化けするときの読み込み方、電話番号や郵便番号の先頭のゼロを残す設定、1万件を超えたときの並び順の注意をまとめます。</summary>
-  </entry>
-  <entry>
-    <title>Googleフォームで回答者に他の回答の概要を見せない設定は？</title>
-    <link href="https://vaynexis.jp/column/google-forms-response-summary-visibility"/>
-    <id>https://vaynexis.jp/column/google-forms-response-summary-visibility</id>
-    <published>2026-11-09T00:00:00+09:00</published>
-    <updated>2026-12-04T00:00:00+09:00</updated>
-    <summary>Googleフォームで、回答者へ結果の概要を共有する設定を確認します。回答の全文やグラフが見える範囲と、編集担当がフォームや回答先のスプレッドシートを見る権限を区別します。配布前に、回答者側で何を確かめるかもまとめます。</summary>
-  </entry>
-  <entry>
-    <title>経理を整え、利益と資金繰りを見える化｜nicommune株式会社の伴走型支援</title>
-    <link href="https://vaynexis.jp/column/partner-nicommune-cloud-accounting"/>
-    <id>https://vaynexis.jp/column/partner-nicommune-cloud-accounting</id>
-    <published>2026-12-02T00:00:00+09:00</published>
-    <updated>2026-12-02T00:00:00+09:00</updated>
-    <summary>経理やお金のことを相談できる相手を探している少人数の会社の経営者やフリーランスの方に、東京・渋谷のnicommune株式会社をご紹介します。経理を整え、利益・資金繰り・手元資金を見える化する伴走型支援と、当社との得意な領域の違いを書きます。</summary>
-  </entry>
-  <entry>
-    <title>レターパックの「ご依頼主様保管用シール」ははがす？はがせない時と返信用の追跡番号</title>
-    <link href="https://vaynexis.jp/column/japanpost-letterpack-sender-seal-tracking-number"/>
-    <id>https://vaynexis.jp/column/japanpost-letterpack-sender-seal-tracking-number</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-01T00:00:00+09:00</updated>
-    <summary>レターパックの「ご依頼主様保管用シール」ははがして出すのか、はがした後どこに貼って残すか、はがせないときはどうするか、返信用レターパックを同封するとき追跡番号をどう控えるかを、日本郵便のよくある質問と追跡サービスの案内で確かめます。配達証との違いや追跡できる期間もまとめます。</summary>
-  </entry>
-  <entry>
-    <title>Outlook（アウトルック）の新規メールのポップアップを表示しない・止めるには？</title>
-    <link href="https://vaynexis.jp/column/outlook-new-mail-notification-popup-off"/>
-    <id>https://vaynexis.jp/column/outlook-new-mail-notification-popup-off</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-01T00:00:00+09:00</updated>
-    <summary>Outlook（アウトルック）の新規メールのポップアップを表示しない・止める（非表示にする）方法を、Microsoft サポートで確かめます。新しい Outlook・従来の Outlook・Outlook.com・Mac・Windows の通知の設定と、音だけ止める方法、会議中だけ止める［応答不可］をまとめます。</summary>
   </entry>
 </feed>
