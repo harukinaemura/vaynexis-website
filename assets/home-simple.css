@@ -1,0 +1,72 @@
+/* トップの簡素化（2026-12-17）で足した分。今の home-a.css の色・字・罫線をそのまま使う */
+html.home-a .m-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:22px}
+html.home-a .m-sub-cta{color:var(--mint);font-size:13px;font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+html.home-a .m-sub-cta:hover{color:var(--white)}
+html.home-a .m-hero-one{font-size:15px;line-height:1.9;max-width:34em}
+
+/* 3つの支援：カードは今の .service-card のまま、文を1行に */
+html.home-a .m-cards .service-card p{min-height:0}
+html.home-a .m-more-link{display:flex;flex-wrap:wrap;gap:10px 28px;margin:28px 0 0;font-size:14px;font-weight:700}
+html.home-a .m-more-link a{color:var(--teal);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:3px}
+html.home-a .m-more-link a:hover{border-color:var(--teal)}
+
+/* 進め方：3段の流れの図 */
+html.home-a .m-flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+html.home-a .m-step{position:relative;background:var(--white);border:1px solid var(--line);padding:26px 26px 24px;margin-right:34px}
+html.home-a .m-step:last-child{margin-right:0}
+html.home-a .m-step:not(:last-child)::after{content:"";position:absolute;top:50%;right:-27px;width:20px;height:20px;border-top:2px solid var(--teal);border-right:2px solid var(--teal);transform:translateY(-50%) rotate(45deg)}
+html.home-a .m-step-no{display:inline-block;font-size:11px;letter-spacing:.14em;font-weight:700;color:var(--white);background:var(--teal);padding:4px 10px}
+html.home-a .m-step h3{font-size:19px;margin:14px 0 10px;color:var(--ink);line-height:1.5}
+html.home-a .m-badge{display:block;font-size:14px;color:var(--navy);background:var(--paper);border-left:3px solid var(--teal);padding:8px 12px;line-height:1.6}
+html.home-a .m-step p{font-size:14px;line-height:1.85;color:var(--muted);margin:12px 0 0}
+
+/* 畳む所 */
+html.home-a .m-fold{margin-top:30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+html.home-a .m-fold>summary{cursor:pointer;list-style:none;padding:16px 4px;font-size:14px;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center}
+html.home-a .m-fold>summary::-webkit-details-marker{display:none}
+html.home-a .m-fold>summary::after{content:"＋";color:var(--teal);font-weight:700}
+html.home-a .m-fold[open]>summary::after{content:"－"}
+html.home-a .m-fold-body{padding:0 4px 20px;font-size:14px;line-height:1.9;color:var(--muted)}
+html.home-a .m-fold-body p{margin:0 0 12px}
+
+/* 確かめる仕組み：3つの絵 */
+html.home-a .m-company{background:var(--paper)}
+html.home-a .m-checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+html.home-a .m-checks li{background:var(--white);border:1px solid var(--line);padding:26px 22px;display:flex;flex-direction:column;gap:10px}
+html.home-a .m-checks svg{width:46px;height:46px;fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+html.home-a .m-checks b{font-size:18px;color:var(--ink)}
+html.home-a .m-checks span{font-size:14px;line-height:1.8;color:var(--muted)}
+
+/* ページの案内：大きなボタン6つ＋すべては畳む */
+html.home-a .m-directory .m-fold .directory-groups{margin-top:6px}
+
+@media (max-width:760px){
+  html.home-a .m-flow{grid-template-columns:1fr}
+  html.home-a .m-step{margin:0 0 34px}
+  html.home-a .m-step:last-child{margin-bottom:0}
+  html.home-a .m-step:not(:last-child)::after{top:auto;bottom:-27px;right:50%;transform:translateX(50%) rotate(135deg)}
+  html.home-a .m-checks{grid-template-columns:1fr}
+  html.home-a .m-checks li{flex-direction:row;align-items:flex-start;flex-wrap:wrap;padding:20px 18px}
+  html.home-a .m-checks li span{flex-basis:100%}
+  html.home-a .m-hero-one{font-size:14px}
+}
+@media (max-width:600px){
+  html.home-a .m-cards{gap:12px}
+  html.home-a .m-cards .service-card{display:grid;grid-template-columns:64px 1fr;column-gap:14px;align-items:start;padding:18px 16px;min-height:0}
+  html.home-a .m-cards .service-card .card-top{grid-row:span 2;display:block;margin:0;padding:0;border:0}
+  html.home-a .m-cards .service-card .card-top span{display:none}
+  html.home-a .m-cards .service-card svg{width:60px;height:46px}
+  html.home-a .m-cards .service-card h3{margin:0 0 4px;font-size:17px}
+  html.home-a .m-cards .service-card p{margin:0;font-size:13px;line-height:1.7}
+  html.home-a .m-step{padding:18px 18px 16px;margin-bottom:30px}
+  html.home-a .m-step h3{font-size:17px;margin:10px 0 8px}
+  html.home-a .m-step p{font-size:13px;margin-top:8px}
+  html.home-a .m-checks{gap:10px}
+  html.home-a .m-checks li{display:grid;grid-template-columns:40px 1fr;column-gap:14px;row-gap:2px;padding:16px}
+  html.home-a .m-checks li svg{grid-row:span 2;width:38px;height:38px}
+  html.home-a .m-checks b{font-size:16px}
+  html.home-a .m-checks li span{font-size:13px;line-height:1.7}
+  html.home-a .m-more-link{margin-top:20px;font-size:13px}
+  html.home-a main .section{padding-top:46px;padding-bottom:46px}
+  html.home-a main .section-heading{margin-bottom:22px}
+}
