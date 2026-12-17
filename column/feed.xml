@@ -4,8 +4,152 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-12-14T00:00:00+09:00</updated>
+  <updated>2026-12-17T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>年次有給休暇管理簿には何を記録し、何年保存するか</title>
+    <link href="https://vaynexis.jp/column/annual-leave-register-items-retention"/>
+    <id>https://vaynexis.jp/column/annual-leave-register-items-retention</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>従業員ごとの年次有給休暇管理簿に書く「時季・日数・基準日」と、保存の年数・数え始めを、労働基準法施行規則と厚生労働省の解説に沿って整理します。休暇の申請を承認した後、誰がいつ管理簿に書き、取得日が変わったらどう直すかまで、総務の担当者の目線で確かめます。</summary>
+  </entry>
+  <entry>
+    <title>保険料の控除証明が紙と電子で届いたら何を対応させるか</title>
+    <link href="https://vaynexis.jp/column/insurance-deduction-certificates-paper-data-matching"/>
+    <id>https://vaynexis.jp/column/insurance-deduction-certificates-paper-data-matching</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>年末調整で、従業員から保険料の控除証明書が紙とデータで混ざって届いたときに、給与の担当者が何を受け取り、何と何を対応させて確かめるかを、国税庁の控除証明書等の電子的交付の案内と年末調整の電子化のFAQに沿って整理します。控除額の計算は扱いません。</summary>
+  </entry>
+  <entry>
+    <title>料金後納承認請求書の書き方は？差出開始予定年月日と1か月の差出予定通（個）数の欄</title>
+    <link href="https://vaynexis.jp/column/japanpost-deferred-payment-approval-request-fields"/>
+    <id>https://vaynexis.jp/column/japanpost-deferred-payment-approval-request-fields</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>郵便の料金を月ごとにまとめて払う料金後納を新しく申し込むときの「料金後納承認請求書」を、日本郵便の記載例の8つの欄に沿って読み解きます。差出開始予定年月日、1か月の差出予定回数・通（個）数と概算額、支払方法と承認書の受け取り方、法人印や本人等確認書類まで、提出前にそろえる情報をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>印紙税書式表示承認不適用届出書はいつ出す？日付と残枚数の書き方</title>
+    <link href="https://vaynexis.jp/column/stamp-format-approval-end-notice"/>
+    <id>https://vaynexis.jp/column/stamp-format-approval-end-notice</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>印紙税書式表示承認不適用届出書を出す時期と記入欄を、国税庁の案内・様式・記載要領に沿って整理します。承認年月日と不適用年月日の違い、理由と発生日、書式表示済み文書の残枚数と処理方法、提出先、控えを残す際の注意を確認し、取りやめ後の準備を進めます。</summary>
+  </entry>
+  <entry>
+    <title>経営セーフティ共済の住所変更｜契約変更届出書の書き方・必要書類・オンライン手続き</title>
+    <link href="https://vaynexis.jp/column/safety-kyosai-balance-certificate-address"/>
+    <id>https://vaynexis.jp/column/safety-kyosai-balance-certificate-address</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>経営セーフティ共済（中小企業倒産防止共済）の住所変更の届け方を、中小機構の案内とよくあるご質問で確かめます。契約変更届出書（様式㊥113）の記入例、法人・個人事業主と共済金貸付の有無で変わる添付書類、提出先の登録取扱機関、オンライン手続き、掛金残高証明書が新住所に届く時期をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>有料職業紹介事業報告書はどう書く？求人数・就職件数と集計の順番</title>
+    <link href="https://vaynexis.jp/column/paid-job-placement-business-report"/>
+    <id>https://vaynexis.jp/column/paid-job-placement-business-report</id>
+    <published>2026-11-15T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>有料職業紹介事業報告書で迷いやすい求人数・就職件数の書き方を、公式の記載要領に沿って整理します。年度累計と年度末時点、人数と延数、離職欄の対象期間の違いを分け、重複計上や収入欄の確認、担当者が用意する記録まで説明します。</summary>
+  </entry>
+  <entry>
+    <title>労働者派遣事業報告書の書き方｜年度報告と6月1日欄を分ける</title>
+    <link href="https://vaynexis.jp/column/worker-dispatch-business-report-dates"/>
+    <id>https://vaynexis.jp/column/worker-dispatch-business-report-dates</id>
+    <published>2026-11-15T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>労働者派遣事業報告書を初めて担当する方向けに、年度報告と6月1日現在の状況報告を分ける考え方を整理します。年度末の人数、期間内の売上や契約件数、基準日に派遣している人数の違いを中心に、提出期限、添付書類、集計担当への依頼と確認の順序を説明します。</summary>
+  </entry>
+  <entry>
+    <title>機械の設置届を出す前に仕様書・配置図と工事予定をそろえる順番</title>
+    <link href="https://vaynexis.jp/column/machine-installation-notice-document-prep"/>
+    <id>https://vaynexis.jp/column/machine-installation-notice-document-prep</id>
+    <published>2026-11-13T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>機械の設置届の準備では、仕様書を集めるだけでなく、配置図と工事予定が同じ計画を示しているかを照合します。対象と届出要否の確認を終えた担当者向けに、添付書類の拾い出し、期限の基準、資料の依頼先、変更箇所の引き継ぎを整理します。</summary>
+  </entry>
+  <entry>
+    <title>産業医・衛生管理者の選任報告（選任届）の添付書類と報告事項｜電子申請・14日以内</title>
+    <link href="https://vaynexis.jp/column/health-officer-appointment-report-documents"/>
+    <id>https://vaynexis.jp/column/health-officer-appointment-report-documents</id>
+    <published>2026-11-10T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>産業医・衛生管理者の選任報告（選任届）の添付書類と報告事項です。産業医は医師免許の写しと産業医の資格を証する書面、衛生管理者は免許の写し又は資格を証する書面を添えます。選任は14日以内、報告は遅滞なく電子申請で。安全管理者・総括安全衛生管理者と共通の様式も確かめます。</summary>
+  </entry>
+  <entry>
+    <title>キャリアアップ助成金の計画書は、取組前にいつ何を提出する？</title>
+    <link href="https://vaynexis.jp/column/career-up-subsidy-plan-before-implementation"/>
+    <id>https://vaynexis.jp/column/career-up-subsidy-plan-before-implementation</id>
+    <published>2026-11-09T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>初めてキャリアアップ助成金の取組を予定した会社が、取組前に計画書を用意する手順です。計画期間の開始日とコース実施日を別々に確認し、令和8年4月8日以降用の様式、労働組合等の意見聴取、所轄への提出控えを揃えます。</summary>
+  </entry>
+  <entry>
+    <title>雇用保険適用事業所情報提供請求書の書き方｜加入者一覧を大阪労働局の様式で請求</title>
+    <link href="https://vaynexis.jp/column/osaka-employment-insurance-current-roster-request"/>
+    <id>https://vaynexis.jp/column/osaka-employment-insurance-current-roster-request</id>
+    <published>2026-11-09T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>雇用保険適用事業所情報提供請求書の書き方です。大阪労働局の様式で、請求者と事業所の欄、依頼する情報（適用事業所台帳ヘッダー１〜３）、照会方法と出力方法、閲覧か写しの交付、委任欄、提出する人ごとの身分確認書類と郵送の同封物を確かめます。</summary>
+  </entry>
+  <entry>
+    <title>事前確定届出給与を出す前に、決議日と支給予定をどうそろえる？</title>
+    <link href="https://vaynexis.jp/column/pre-determined-officer-pay-filing-records"/>
+    <id>https://vaynexis.jp/column/pre-determined-officer-pay-filing-records</id>
+    <published>2026-11-09T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>役員への金銭支給について事前確定届出給与を届け出るとき、決議日と職務開始日を別に確認し、役員ごとの支給時期・額を付表1へ対応させます。会計期間の開始日、設立時や臨時改定の条件、税務担当に渡す資料を整理します。</summary>
+  </entry>
+  <entry>
+    <title>納税証明書を頼まれたら提出先が求める種類と受取方法の確かめ方</title>
+    <link href="https://vaynexis.jp/column/national-tax-certificate-type-and-receipt"/>
+    <id>https://vaynexis.jp/column/national-tax-certificate-type-and-receipt</id>
+    <published>2026-11-08T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>納税証明書を求められた担当者向けに、提出先へ確かめる種類、税目、対象年度、発行時期、紙・電子データの指定を整理します。証明内容の違いと受取方法ごとの準備を押さえ、請求する人と受け取る人の間で確認事項を引き継ぐための流れと確認表をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>消防署の立入検査で指摘を受けたら、改修等報告書に何をそろえる？</title>
+    <link href="https://vaynexis.jp/column/fire-inspection-correction-report-preparation"/>
+    <id>https://vaynexis.jp/column/fire-inspection-correction-report-preparation</id>
+    <published>2026-11-08T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>立入検査の指摘後に提出する報告書は、改修済みの内容と今後の予定を集めるところから準備します。船橋市の公式案内を例に、通知書で見る期限と提出先、責任者や設備業者への確認、郵送時の書類、社内の分担を整理し、是正方法の判断は担当職員や専門家に確認する流れを示します。</summary>
+  </entry>
+  <entry>
+    <title>社会保険の住所変更（会社の移転・社名変更）｜所在地変更届の提出先・5日以内・添付書類</title>
+    <link href="https://vaynexis.jp/column/social-insurance-office-name-address-change"/>
+    <id>https://vaynexis.jp/column/social-insurance-office-name-address-change</id>
+    <published>2026-11-04T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>会社の移転・社名変更の社会保険の住所変更は、「適用事業所名称/所在地変更（訂正）届」を5日以内に出します。管轄内・管轄外の提出先、90日以内の登記簿謄本のコピー、他県への移転で変わる保険料率と資格確認書を確かめます。</summary>
+  </entry>
+  <entry>
+    <title>従業員が退職したとき社会保険資格喪失届には何の書類を返すか</title>
+    <link href="https://vaynexis.jp/column/resignation-insurance-certificate-return"/>
+    <id>https://vaynexis.jp/column/resignation-insurance-certificate-return</id>
+    <published>2026-11-04T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>退職時に返してもらう書類は、加入先と交付状況、有効期限を分けて確認します。本人だけでなく家族分も含めた回収の流れ、返却不要の書類との区別、回収できない場合の届出、提出前後に残す記録を整理し、担当者が最後に点検できる確認表をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>会社宛ての不在郵便を窓口へ取りに行く前の書類と確認事項</title>
+    <link href="https://vaynexis.jp/column/company-mail-pickup-post-office"/>
+    <id>https://vaynexis.jp/column/company-mail-pickup-post-office</id>
+    <published>2026-11-03T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>会社宛ての不在郵便を窓口へ取りに行く担当者に向けて、持参物の基本、宛名と受取に行く人の伝え方、保管先と期限の確認を整理します。本人向けの案内と会社側で確かめることを分け、出発前の問い合わせから受取後の引き継ぎまで、準備の順をまとめました。</summary>
+  </entry>
+  <entry>
+    <title>滋賀県でAIの相談ができる窓口。公的な支援機関と民間の相談先の使い分け</title>
+    <link href="https://vaynexis.jp/column/shiga-ai-consultation"/>
+    <id>https://vaynexis.jp/column/shiga-ai-consultation</id>
+    <published>2026-11-01T00:00:00+09:00</published>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <summary>滋賀県内でAIやデジタル化の相談ができる公的な窓口（滋賀県よろず支援拠点、滋賀県産業支援プラザの窓口相談、滋賀県DX官民協創サロン、商工会議所のエキスパートバンク）の費用と条件を公式ページで確かめてまとめ、民間の相談先との使い分けと、相談の前に用意するものを紹介します。</summary>
+  </entry>
   <entry>
     <title>外国人の方の雇用や在留手続きで迷ったときの相談先｜かわな行政書士事務所のご紹介</title>
     <link href="https://vaynexis.jp/column/partner-kawana-gyosei-visa"/>
@@ -261,149 +405,5 @@
     <published>2026-11-16T00:00:00+09:00</published>
     <updated>2026-12-12T00:00:00+09:00</updated>
     <summary>電離放射線健康診断結果報告書の提出先（所轄労働基準監督署長）と期限（遅滞なく）を、電離放射線障害防止規則第58条の現行の条文で確かめます。様式第2号の主な欄の記入例、50人未満の事業場の扱い、令和7年1月からの電子申請の義務化との関係、一般の健診の報告との違いもまとめます。</summary>
-  </entry>
-  <entry>
-    <title>小型ボイラー設置報告書の書き方と記入例｜様式第26号・提出先と添付図面</title>
-    <link href="https://vaynexis.jp/column/small-boiler-installation-report-fields"/>
-    <id>https://vaynexis.jp/column/small-boiler-installation-report-fields</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>小型ボイラー設置報告書（様式第26号）は、小型ボイラーを設置したとき遅滞なく所轄労働基準監督署長に出す報告です。厚生労働省の様式の場所、構造図・小型ボイラー明細書・周囲の状況の図面の添付、①事業の種類から⑪煙突までの欄の書き方を架空の記入例で示し、設置前に出すボイラー設置届との違いも表で整理します。</summary>
-  </entry>
-  <entry>
-    <title>郵便局留めで送る側の書き方｜宛名に相手の住所も書く？記入例と郵便番号</title>
-    <link href="https://vaynexis.jp/column/post-office-hold-address"/>
-    <id>https://vaynexis.jp/column/post-office-hold-address</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>郵便局留め（郵便局留）で送る側の宛名の書き方を、日本郵便の案内で確かめます。受け取りたい郵便局の郵便番号、「（局名）留」の表示、相手の住所と氏名（ゆうパック等は電話番号も）を記入例の図で示し、コンビニから出すときの郵便番号と市町村名、保管期間10日間、受け取る人に伝えることもまとめます。</summary>
-  </entry>
-  <entry>
-    <title>有機溶剤等健康診断結果報告書はどう書く？人数と提出先</title>
-    <link href="https://vaynexis.jp/column/organic-solvent-health-report-counts"/>
-    <id>https://vaynexis.jp/column/organic-solvent-health-report-counts</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>有機溶剤等健康診断結果報告書の提出先（所轄労働基準監督署長）と期限（遅滞なく）、電子申請と書面の経過措置を、有機溶剤中毒予防規則第30条の3の現行の条文で確かめます。在籍・従事・受診や所見のあった者の人数の数え方と記入例、50人未満の事業場の扱い、一般の健診の報告との違いもまとめます。</summary>
-  </entry>
-  <entry>
-    <title>印紙税申告・申請等事務代理人届出書の書き方・記入例｜提出先・提出時期・e-Tax</title>
-    <link href="https://vaynexis.jp/column/stamp-tax-procedure-agent-notice"/>
-    <id>https://vaynexis.jp/column/stamp-tax-procedure-agent-notice</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>申告・申請等事務代理人届出書（印紙税申告・申請等事務代理人届出書）の書き方を、国税庁の手続案内と様式で確かめます。届出者・納税地・代理人・代理させる事項の欄の記入例、提出先と提出時期、e-Taxのイメージデータでの提出、税務署の受付時間、番号の記載、よくある質問をまとめます。</summary>
-  </entry>
-  <entry>
-    <title>関係派遣先派遣割合報告書はいつ出す？対象事業年度と提出先</title>
-    <link href="https://vaynexis.jp/column/related-dispatch-ratio-report-deadline"/>
-    <id>https://vaynexis.jp/column/related-dispatch-ratio-report-deadline</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>関係派遣先派遣割合報告書（様式第12号-2）の提出期限・提出先・作る単位を、施行規則と厚生労働省の業務取扱要領で確かめます。毎事業年度経過後3か月以内・事業主単位・労働局経由で出すこと、派遣割合の計算の記入例、連結決算の欄と添付書類、電子申請の入口、収支決算書との違いもまとめます。</summary>
-  </entry>
-  <entry>
-    <title>職業紹介事業変更届出書の書き方・期限・添付書類・提出先｜責任者交代の記入例</title>
-    <link href="https://vaynexis.jp/column/employment-placement-manager-change"/>
-    <id>https://vaynexis.jp/column/employment-placement-manager-change</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>職業紹介事業変更届出書（有料・無料職業紹介事業変更届出書・様式第6号）の書き方を、厚生労働省の業務運営要領と労働局の記入例で確かめます。①〜⑭の欄、責任者交代の記入例、変更の種類ごとの期限（10日以内・30日以内）と添付書類、提出先の労働局と部数、よくある質問をまとめます。</summary>
-  </entry>
-  <entry>
-    <title>経営セーフティ共済の住所変更｜契約変更届出書の書き方・必要書類・オンライン手続き</title>
-    <link href="https://vaynexis.jp/column/safety-kyosai-balance-certificate-address"/>
-    <id>https://vaynexis.jp/column/safety-kyosai-balance-certificate-address</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>経営セーフティ共済（中小企業倒産防止共済）の住所変更の届け方を、中小機構の案内とよくあるご質問で確かめます。契約変更届出書（様式㊥113）の記入例、法人・個人事業主と共済金貸付の有無で変わる添付書類、提出先の登録取扱機関、オンライン手続き、掛金残高証明書が新住所に届く時期をまとめます。</summary>
-  </entry>
-  <entry>
-    <title>共済契約締結証書とは？経営セーフティ共済でいつ届くか・紛失したときの再発行</title>
-    <link href="https://vaynexis.jp/column/safety-kyosai-contract-certificate-delivery"/>
-    <id>https://vaynexis.jp/column/safety-kyosai-contract-certificate-delivery</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>共済契約締結証書とは何かを、中小機構の案内とよくあるご質問で確かめます。経営セーフティ共済（中小企業倒産防止共済）の証書（様式㊥111）が届く時期と条件、主な欄の見方、届かないときの照会先、紛失したときの再発行の申請と届くまでの日数、解約のときの扱いをまとめます。</summary>
-  </entry>
-  <entry>
-    <title>消防設備工事の着工届（工事整備対象設備等着工届出書）とは？期限・添付図書と設置届との違い</title>
-    <link href="https://vaynexis.jp/column/fire-equipment-construction-start-notice"/>
-    <id>https://vaynexis.jp/column/fire-equipment-construction-start-notice</id>
-    <published>2026-11-11T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>消防設備工事の着工届（工事整備対象設備等着工届出書）を、だれが・いつまでに・どこへ・何を添えて出すかを、消防法・施行令・施行規則と松山市・仙台市の案内で確かめます。工事のあとに出す設置届との違いの表、着工届が要る消防工事と消防設備士の資格、届出書の欄の記入例（架空）、電子申請、よくある質問もまとめます。</summary>
-  </entry>
-  <entry>
-    <title>定期健康診断の結果報告を電子申請する前に、何を揃える？</title>
-    <link href="https://vaynexis.jp/column/regular-health-checkup-electronic-report-workplace"/>
-    <id>https://vaynexis.jp/column/regular-health-checkup-electronic-report-workplace</id>
-    <published>2026-11-09T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>定期健康診断の結果報告を電子申請する手順を、厚生労働省の入力支援サービスの説明書とよくある質問で確かめます。入口と必要なアカウント、入力から送信までの操作、到達番号と審査状況の見方、取下げと再提出、控えの受け取り、書面の経過措置、事業場ごとの分け方をまとめます。</summary>
-  </entry>
-  <entry>
-    <title>兼業届とは？副業・兼業届の書き方と記入例（雇用の有無・勤務時間）｜誓約書との違い</title>
-    <link href="https://vaynexis.jp/column/side-job-notice-employment-hours-fields"/>
-    <id>https://vaynexis.jp/column/side-job-notice-employment-hours-fields</id>
-    <published>2026-11-09T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>兼業届（副業・兼業に関する届出）とは何かを、厚生労働省のガイドラインとモデル就業規則で確かめます。届出様式例に沿った書き方と架空の記入例、雇用か非雇用か・契約期間・所定労働時間・所定外労働の見込みの欄、労働時間の通算と36協定、副業の誓約書・合意書との違い、よくある質問もまとめます。</summary>
-  </entry>
-  <entry>
-    <title>複数の事業場の36協定を本社から一括届出するときの添付書類</title>
-    <link href="https://vaynexis.jp/column/saburoku-agreement-head-office-bulk-filing"/>
-    <id>https://vaynexis.jp/column/saburoku-agreement-head-office-bulk-filing</id>
-    <published>2026-11-04T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>複数の事業場の36協定を本社から一括届出するときの条件・提出先・添付書類を、厚生労働省のパンフレットとツールの利用方法で確かめます。e-Govと「確かめよう労働条件」での事業場一覧CSVの扱い、就業規則届と1年単位の変形労働時間制に関する協定届の本社一括届出との違いもまとめます。</summary>
-  </entry>
-  <entry>
-    <title>滋賀県でAIの相談ができる窓口。公的な支援機関と民間の相談先の使い分け</title>
-    <link href="https://vaynexis.jp/column/shiga-ai-consultation"/>
-    <id>https://vaynexis.jp/column/shiga-ai-consultation</id>
-    <published>2026-11-01T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>滋賀県内でAIやデジタル化の相談ができる公的な窓口（滋賀県よろず支援拠点、滋賀県産業支援プラザの窓口相談、滋賀県DX官民協創サロン、商工会議所のエキスパートバンク）の費用と条件を公式ページで確かめてまとめ、民間の相談先との使い分けと、相談の前に用意するものを紹介します。</summary>
-  </entry>
-  <entry>
-    <title>TeamsのNoise suppression（ノイズ抑制）とは？オンとオフの使い分け</title>
-    <link href="https://vaynexis.jp/column/teams-noise-suppression-meeting-background-sounds"/>
-    <id>https://vaynexis.jp/column/teams-noise-suppression-meeting-background-sounds</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>Teams の Noise suppression（ノイズ抑制）とは何かを Microsoft サポートで確かめます。既定でオンのこと、オンとオフのどちらにするか、パソコンの［デバイス］と会議中の切り替え場所、iPhone の［自動］［低］［高］、［バックグラウンド ノイズのみ］と［音声分離］の違いをまとめます。</summary>
-  </entry>
-  <entry>
-    <title>Teamsで既読をつけない設定は？開封確認メッセージをオフにする手順と注意点</title>
-    <link href="https://vaynexis.jp/column/teams-turn-off-read-receipts"/>
-    <id>https://vaynexis.jp/column/teams-turn-off-read-receipts</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>Teams で既読をつけない設定は、［開封確認メッセージ］をオフにすることです。デスクトップとモバイルの切り替え場所、オフにすると自分も相手の既読が見えなくなる点、管理者のポリシーで変えられない場合、グループ チャットとチャネルの扱い、「未読にする」との違いを Microsoft のヘルプで確かめます。</summary>
-  </entry>
-  <entry>
-    <title>内定承諾書とは？入社承諾書との違いと書き方（日付・宛名・押印）</title>
-    <link href="https://vaynexis.jp/column/job-offer-acceptance-letter-fields"/>
-    <id>https://vaynexis.jp/column/job-offer-acceptance-letter-fields</id>
-    <published>2026-11-06T00:00:00+09:00</published>
-    <updated>2026-12-11T00:00:00+09:00</updated>
-    <summary>内定承諾書とは何かを、岡山労働局が載せる入社承諾書の参考様式、政府の就職・採用活動の要請事項、最高裁の判決で確かめます。入社承諾書・就職確約書・誓約書との違い、日付・宛名・現住所・氏名・押印の書き方、内定の取消しや辞退で迷うときの相談先、会社側の書式の整え方もまとめます。</summary>
-  </entry>
-  <entry>
-    <title>給与支払報告書の書き方｜総括表の各欄・提出先・退職者の扱い（令和8年分）</title>
-    <link href="https://vaynexis.jp/column/salary-payment-report-destination-summary-sheet"/>
-    <id>https://vaynexis.jp/column/salary-payment-report-destination-summary-sheet</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-09T00:00:00+09:00</updated>
-    <summary>給与支払報告書の書き方を、国税庁の令和8年分の手引と総務省の総括表の記載要領で確かめます。個人別明細書の「○」の欄・個人番号・摘要欄、総括表の人数の数え方、従業員の住所で決まる提出先、退職者の扱い、令和9年2月1日の期限、普通徴収の切替、千葉市の提出先の例もまとめます。</summary>
-  </entry>
-  <entry>
-    <title>表示方法届出書（酒類）とは？書き方・提出先と添える表示証・表示場所の略図</title>
-    <link href="https://vaynexis.jp/column/liquor-label-notice-samples-location-diagram"/>
-    <id>https://vaynexis.jp/column/liquor-label-notice-samples-location-diagram</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-09T00:00:00+09:00</updated>
-    <summary>表示方法届出書は酒類の容器に表示する品目の表示方法を届け出る書類です。出す人と提出時期、税務署・税関の提出先、様式の欄の書き方、添付する表示証等と表示場所の略図、届出を省略できる場合、輸入酒類の届出書類を、国税庁の記載要領・通達と法令で確かめます。</summary>
   </entry>
 </feed>
