@@ -177,7 +177,7 @@ html.home-a .time-evidence-bar::before {
   content: "";
   background: var(--teal);
 }
-/* Four-hour scale: the estimate starts at 120 minutes and the recorded time is 12 minutes. */
+/* Four-hour scale: the estimate starts at 120 minutes. */
 html.home-a .time-evidence-bar.is-estimate::before {
   width: 50%;
 }
@@ -185,9 +185,6 @@ html.home-a .time-evidence-bar.is-estimate::after {
   content: "";
   flex: 1;
   background: repeating-linear-gradient(135deg, var(--teal) 0 2px, var(--line) 2px 5px);
-}
-html.home-a .time-evidence-bar.is-recorded::before {
-  width: 5%;
 }
 html.home-a .time-evidence-axis {
   display: grid;
