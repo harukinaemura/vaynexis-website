@@ -4,8 +4,32 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-12-17T00:00:00+09:00</updated>
+  <updated>2026-12-22T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>健康保険の任意継続の手続きはいつまで？退職日の翌日から20日以内、申出書の出し先と書類</title>
+    <link href="https://vaynexis.jp/column/voluntary-health-insurance-enrollment-deadline"/>
+    <id>https://vaynexis.jp/column/voluntary-health-insurance-enrollment-deadline</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-22T00:00:00+09:00</updated>
+    <summary>健康保険の任意継続の手続きは、任意継続被保険者資格取得申出書を、退職日の翌日から20日以内に、住んでいる都道府県の協会けんぽ支部へ届くように出します。加入の条件、必要書類、期限を過ぎたとき、保険料と最初の納付、資格情報のお知らせが届くまでの受診をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>タスクバーの非表示を解除するには？Windows 11で自動的に隠れる設定を戻す手順</title>
+    <link href="https://vaynexis.jp/column/windows-11-disable-taskbar-auto-hide"/>
+    <id>https://vaynexis.jp/column/windows-11-disable-taskbar-auto-hide</id>
+    <published>2026-11-16T00:00:00+09:00</published>
+    <updated>2026-12-22T00:00:00+09:00</updated>
+    <summary>Windows 11でタスクバーの非表示を解除するには、［タスク バーの設定］の［タスク バーの動作］で［タスク バーを自動的に非表示にする］のチェックを外します。右クリックできないときの開き方、横に置きたい・自動で隠したいときの答え、解除しても表示されないときの確認点も、公式の案内で確かめて整理します。</summary>
+  </entry>
+  <entry>
+    <title>求人の自己申告書とは？様式例第7号（厚生労働省・令和8年10月版）の書き方と記入例</title>
+    <link href="https://vaynexis.jp/column/job-posting-self-declaration-form"/>
+    <id>https://vaynexis.jp/column/job-posting-self-declaration-form</id>
+    <published>2026-11-12T00:00:00+09:00</published>
+    <updated>2026-12-22T00:00:00+09:00</updated>
+    <summary>求人の自己申告書は、求人を出す会社が、職業安定法の求人不受理の対象に当たらないことを、職業紹介事業者やハローワークに申告する書類です。厚生労働省の様式例第7号（令和8年10月版）の記入欄とレ点の付け方、該当するときや出さないときの扱い、記入例を整理します。</summary>
+  </entry>
   <entry>
     <title>年次有給休暇管理簿には何を記録し、何年保存するか</title>
     <link href="https://vaynexis.jp/column/annual-leave-register-items-retention"/>
@@ -381,29 +405,5 @@
     <published>2026-11-18T00:00:00+09:00</published>
     <updated>2026-12-12T00:00:00+09:00</updated>
     <summary>労災の支給決定通知書はどこに届くかを、厚生労働省の「労災保険給付の受給者の皆様へ」と労働局の案内で確かめます。通知は受給者（請求した本人）に届き、受任者払いのときは支払振込通知書が会社に届くこと、はがきの見方、届くまでの目安、届かない・なくしたときの問い合わせ先と支払証明をまとめます。</summary>
-  </entry>
-  <entry>
-    <title>ハローワークの事業所番号がわからないときの調べ方・書いてある書類とアカウント作成コード</title>
-    <link href="https://vaynexis.jp/column/hellowork-employer-mypage-office-number-unknown"/>
-    <id>https://vaynexis.jp/column/hellowork-employer-mypage-office-number-unknown</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>ハローワークの事業所番号がわからないときの調べ方を、厚生労働省・労働局・ハローワークの案内で確かめます。番号が書いてある求人票や雇用保険の書類、4桁-6桁-1桁の番号の形、労働保険番号との違い、管轄のハローワークへの問い合わせ、求人者マイページのアカウント作成コードがわからないときの進め方もまとめます。</summary>
-  </entry>
-  <entry>
-    <title>マイナアプリ・マイナポータルはログアウトした方がいい？するとどうなるか</title>
-    <link href="https://vaynexis.jp/column/mynaportal-my-information-save-before-logout"/>
-    <id>https://vaynexis.jp/column/mynaportal-my-information-save-before-logout</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>マイナアプリでマイナポータルを使ったあと、ログアウトした方がいいか、ログアウトするとどうなるかを、デジタル庁の使い方とよくある質問で確かめます。自動ログアウトの条件、ログアウトで消える「わたしの情報」の保存のしかた、アプリの「この端末からログアウト」との違いもまとめます。</summary>
-  </entry>
-  <entry>
-    <title>電離放射線健康診断結果報告書の提出先と期限｜様式第2号・電子申請・一般の健診との違い</title>
-    <link href="https://vaynexis.jp/column/ionizing-radiation-health-report-deadline"/>
-    <id>https://vaynexis.jp/column/ionizing-radiation-health-report-deadline</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-12T00:00:00+09:00</updated>
-    <summary>電離放射線健康診断結果報告書の提出先（所轄労働基準監督署長）と期限（遅滞なく）を、電離放射線障害防止規則第58条の現行の条文で確かめます。様式第2号の主な欄の記入例、50人未満の事業場の扱い、令和7年1月からの電子申請の義務化との関係、一般の健診の報告との違いもまとめます。</summary>
   </entry>
 </feed>
