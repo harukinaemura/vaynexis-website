@@ -4,8 +4,32 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-12-22T00:00:00+09:00</updated>
+  <updated>2026-12-23T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>施工体制台帳とは？必要な工事の金額・書き方・添付書類と施工体系図との違い</title>
+    <link href="https://vaynexis.jp/column/construction-sekou-taicho-subcontract-documents"/>
+    <id>https://vaynexis.jp/column/construction-sekou-taicho-subcontract-documents</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-23T00:00:00+09:00</updated>
+    <summary>施工体制台帳とは、工事を請け負う全ての下請の会社名や施工範囲、技術者の氏名などを書いて、元請が現場に備え置く台帳です。作成が必要な工事の金額（公共・民間）、書く内容、添付書類、再下請負通知書、施工体系図との違い、写しの提出、保存期間をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>閉鎖事項証明書をオンラインで取る方法｜手数料と証明書種類・会社法人等番号の注意</title>
+    <link href="https://vaynexis.jp/column/closed-matters-certificate-online-request"/>
+    <id>https://vaynexis.jp/column/closed-matters-certificate-online-request</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-23T00:00:00+09:00</updated>
+    <summary>会社の閉鎖事項証明書は、登記・供託オンライン申請システムで請求し、郵送か窓口で受け取れます。手数料は1通が50枚までなら郵送520円、窓口受取490円です。履歴事項証明書との違い、証明書種類の選び方、使える時間と納付期限、会社法人等番号を入れずに請求する場合をまとめます。</summary>
+  </entry>
+  <entry>
+    <title>内国貨物船用品（機用品）積込承認申告書の書き方｜外国貨物の様式との違い</title>
+    <link href="https://vaynexis.jp/column/foreign-ship-stores-loading-declaration-records"/>
+    <id>https://vaynexis.jp/column/foreign-ship-stores-loading-declaration-records</id>
+    <published>2026-11-14T00:00:00+09:00</published>
+    <updated>2026-12-23T00:00:00+09:00</updated>
+    <summary>内国貨物船用品（機用品）積込承認申告書（税関様式C第2160号）の書き方を、欄ごとに説明します。出す通数と時期、申告者になれる人、様式の入手先、NACCSでの申告のほか、外国貨物船用品（機用品）積込（個別・包括）承認申告書（C第2130号）との違いも表で比べます。</summary>
+  </entry>
   <entry>
     <title>Wordの文字カウントで選択した文章だけの文字数を見るには</title>
     <link href="https://vaynexis.jp/column/word-count-selected-text-status-bar"/>
@@ -381,29 +405,5 @@
     <published>2026-11-18T00:00:00+09:00</published>
     <updated>2026-12-13T00:00:00+09:00</updated>
     <summary>e-Taxのメッセージボックス（お知らせ・受信通知）が開けない・見れないときに確かめる順を、症状・原因・対処の表と図で示します。鍵マークは個人が利用者識別番号とパスワードで入ったときに付き、マイナンバーカード等の追加認証で開けます。送信エラーの見方と、帳票が表示されないときの環境の確かめ方も載せます。</summary>
-  </entry>
-  <entry>
-    <title>是正報告書のテンプレート（Word）と書き方｜記入例と添付資料</title>
-    <link href="https://vaynexis.jp/column/labor-correction-report-facts-attachments"/>
-    <id>https://vaynexis.jp/column/labor-correction-report-facts-attachments</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-13T00:00:00+09:00</updated>
-    <summary>是正報告書のテンプレート（参考様式）を載せている労働局のページと、その欄に沿って当社が作った Word のひな形（架空の記入例つき）を案内します。欄ごとの書き方、写真や領収証などの添付資料、報告の時期と郵送・メールでの出し方、終わっていない項目の書き方も、労働局の資料で確かめます。</summary>
-  </entry>
-  <entry>
-    <title>事前確定届出給与に関する変更届出書の書き方と記載例（付表・期限）</title>
-    <link href="https://vaynexis.jp/column/officer-pay-change-notice"/>
-    <id>https://vaynexis.jp/column/officer-pay-change-notice</id>
-    <published>2026-11-16T00:00:00+09:00</published>
-    <updated>2026-12-13T00:00:00+09:00</updated>
-    <summary>事前確定届出給与に関する変更届出書の書き方を、国税庁の記載要領に沿って本体の①〜⑥・届出期限の欄と、付表の変更後・変更前（届出額・支給額）の欄に分けて確かめます。架空の会社の記載例の図、臨時改定事由と業績悪化改定事由の期限、当初の届出との違い、e-Taxでの提出もまとめます。</summary>
-  </entry>
-  <entry>
-    <title>会社名・本店住所が変わったときのインボイス登録事項の変更手続き</title>
-    <link href="https://vaynexis.jp/column/invoice-registration-change"/>
-    <id>https://vaynexis.jp/column/invoice-registration-change</id>
-    <published>2026-11-03T00:00:00+09:00</published>
-    <updated>2026-12-13T00:00:00+09:00</updated>
-    <summary>会社の住所変更（本店移転）や社名変更のときの、インボイスの登録事項の変更手続きを国税庁の案内で確かめます。異動届出書で足りる場合、登載事項変更届出書の書き方（架空の記入例）、提出時期と郵送先、法務局・税務署・年金事務所・労働基準監督署・ハローワークへの届出の一覧もまとめます。</summary>
   </entry>
 </feed>
