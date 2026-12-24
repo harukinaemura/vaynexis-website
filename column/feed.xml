@@ -4,8 +4,16 @@
   <link href="https://vaynexis.jp/column/feed.xml" rel="self"/>
   <link href="https://vaynexis.jp/column"/>
   <id>https://vaynexis.jp/column</id>
-  <updated>2026-12-23T00:00:00+09:00</updated>
+  <updated>2026-12-24T00:00:00+09:00</updated>
   <author><name>合同会社Vaynexis</name></author>
+  <entry>
+    <title>Outlookで来年の祝日を予定表に追加するには？2027年の祝日が出ないときの対処</title>
+    <link href="https://vaynexis.jp/column/outlook-new-add-japan-holidays-calendar"/>
+    <id>https://vaynexis.jp/column/outlook-new-add-japan-holidays-calendar</id>
+    <published>2026-11-18T00:00:00+09:00</published>
+    <updated>2026-12-24T00:00:00+09:00</updated>
+    <summary>Outlook の予定表に2027年の祝日が表示されないときの確かめ方と補い方を、Microsoft が公表している既知の問題をもとにまとめます。新しい Outlook・Web・クラシック Outlook で祝日を追加する手順、内閣府の2027年の祝日の表、重複と削除も載せています。</summary>
+  </entry>
   <entry>
     <title>施工体制台帳とは？必要な工事の金額・書き方・添付書類と施工体系図との違い</title>
     <link href="https://vaynexis.jp/column/construction-sekou-taicho-subcontract-documents"/>
@@ -397,13 +405,5 @@
     <published>2026-11-18T00:00:00+09:00</published>
     <updated>2026-12-13T00:00:00+09:00</updated>
     <summary>e-Taxの電子証明書の登録方法を、法人と個人に分けて画面の名前つきで確かめます。登録は「マイページ」→「その他の登録情報」→「電子証明書の登録」から行います。法人がスマホで登録できるのは代表者個人のマイナンバーカード等だけです。期限切れのときと、QRコード付証明書等作成システムとの違いも見ます。</summary>
-  </entry>
-  <entry>
-    <title>e-Taxのメッセージボックスが開けない・見れないときは？鍵マークと追加認証</title>
-    <link href="https://vaynexis.jp/column/etax-notice-lock-icon-additional-auth"/>
-    <id>https://vaynexis.jp/column/etax-notice-lock-icon-additional-auth</id>
-    <published>2026-11-18T00:00:00+09:00</published>
-    <updated>2026-12-13T00:00:00+09:00</updated>
-    <summary>e-Taxのメッセージボックス（お知らせ・受信通知）が開けない・見れないときに確かめる順を、症状・原因・対処の表と図で示します。鍵マークは個人が利用者識別番号とパスワードで入ったときに付き、マイナンバーカード等の追加認証で開けます。送信エラーの見方と、帳票が表示されないときの環境の確かめ方も載せます。</summary>
   </entry>
 </feed>
